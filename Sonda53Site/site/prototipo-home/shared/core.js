@@ -8,9 +8,9 @@ const SITES=[
  {id:"edu",href:"edu.html",c:"linear-gradient(135deg,#E6C99A,#441A1B)",vc:"#2a0e10"},
  {id:"esp",href:"esports.html",c:"conic-gradient(from 200deg,#B9925B,#441A1B,#05080c,#B9925B)",vc:"#05080c"}];
 const COMMON={
-pt:{menu:"Menu",snd_on:"Ligar som",snd_off:"Desligar som",eco:"Sites da SONDA53",s_hub:"Portal SONDA53",s_hub_d:"A marca e a missão",s_ass:"SONDA53 Assessoria",s_ass_d:"Marketing, sites e audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Treinamentos para empresas",s_esp:"SONDA E-sports",s_esp_d:"Campeonatos e lutas ao vivo",next:"Continuar",back:"Voltar",send:"Lançar",done:"Missão recebida, {n}.",done_n:"Protótipo: nenhum dado foi enviado.",q1:"Como podemos te chamar?",q3:"Seu melhor e-mail ou WhatsApp",play:"Ver",direct:"Prefere falar direto?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos da equipe em breve.",sample:"Projetos de exemplo. O portfólio real virá da pasta do Drive.",close:"Fechar",cinema:"Aqui o vídeo do projeto toca em tela cheia, protegido e sem download.",ask:"Pedir proposta",consult:"Sob consulta",f_sites:"Sites",f_social:"Redes",f_contact:"Contato",f_copy:"© 2026 SONDA53 · Protótipo de design",boot:"Toque para decolar · som ligado",to_portal:"Portal SONDA53",k_video:"Vídeo",k_photo:"Foto",o_prev:"Anterior",o_next:"Próximo",follow:"Siga a missão"},
-en:{menu:"Menu",snd_on:"Turn sound on",snd_off:"Turn sound off",eco:"SONDA53 sites",s_hub:"SONDA53 Portal",s_hub_d:"The brand and the mission",s_ass:"SONDA53 Agency",s_ass_d:"Marketing, websites and video",s_edu:"SONDA53 EDU",s_edu_d:"Corporate training",s_esp:"SONDA E-sports",s_esp_d:"Live tournaments and fights",next:"Continue",back:"Back",send:"Launch",done:"Mission received, {n}.",done_n:"Prototype: no data was sent.",q1:"What should we call you?",q3:"Your best email or WhatsApp",play:"View",direct:"Rather talk directly?",wa:"Sales WhatsApp",all:"All",soon:"Team photos coming soon.",sample:"Sample projects. The real portfolio will come from the Drive folder.",close:"Close",cinema:"The project video plays here full screen, protected and not downloadable.",ask:"Request a proposal",consult:"On request",f_sites:"Sites",f_social:"Social",f_contact:"Contact",f_copy:"© 2026 SONDA53 · Design prototype",boot:"Tap to lift off · sound on",to_portal:"SONDA53 Portal",k_video:"Video",k_photo:"Photo",o_prev:"Previous",o_next:"Next",follow:"Follow the mission"},
-es:{menu:"Menú",snd_on:"Activar sonido",snd_off:"Desactivar sonido",eco:"Sitios de SONDA53",s_hub:"Portal SONDA53",s_hub_d:"La marca y la misión",s_ass:"SONDA53 Agencia",s_ass_d:"Marketing, webs y audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Capacitación para empresas",s_esp:"SONDA E-sports",s_esp_d:"Torneos y luchas en vivo",next:"Continuar",back:"Volver",send:"Lanzar",done:"Misión recibida, {n}.",done_n:"Prototipo: no se envió ningún dato.",q1:"¿Cómo te llamamos?",q3:"Tu mejor e-mail o WhatsApp",play:"Ver",direct:"¿Prefieres hablar directo?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos del equipo muy pronto.",sample:"Proyectos de ejemplo. El portafolio real vendrá de la carpeta de Drive.",close:"Cerrar",cinema:"Aquí el video del proyecto se ve a pantalla completa, protegido y sin descarga.",ask:"Pedir propuesta",consult:"A consultar",f_sites:"Sitios",f_social:"Redes",f_contact:"Contacto",f_copy:"© 2026 SONDA53 · Prototipo de diseño",boot:"Toca para despegar · sonido activado",to_portal:"Portal SONDA53",k_video:"Video",k_photo:"Foto",o_prev:"Anterior",o_next:"Siguiente",follow:"Sigue la misión"}};
+pt:{menu:"Menu",snd_on:"Ligar som",snd_off:"Desligar som",eco:"Sites da SONDA53",s_hub:"Portal SONDA53",s_hub_d:"A marca e a missão",s_ass:"SONDA53 Assessoria",s_ass_d:"Marketing, sites e audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Treinamentos para empresas",s_esp:"SONDA E-sports",s_esp_d:"Campeonatos e lutas ao vivo",next:"Continuar",back:"Voltar",send:"Lançar",done:"Missão recebida, {n}.",done_n:"Protótipo: nenhum dado foi enviado.",q1:"Como podemos te chamar?",q3:"Seu melhor e-mail ou WhatsApp",play:"Ver",direct:"Prefere falar direto?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos da equipe em breve.",sample:"Projetos de exemplo. O portfólio real virá da pasta do Drive.",close:"Fechar",cinema:"Aqui o vídeo do projeto toca em tela cheia, protegido e sem download.",ask:"Pedir proposta",consult:"Sob consulta",f_sites:"Sites",f_social:"Redes",f_contact:"Contato",f_copy:"© 2026 SONDA53 · Protótipo de design",boot:"Toque para decolar · som ligado",to_portal:"Portal SONDA53",k_video:"Vídeo",k_photo:"Foto",o_prev:"Anterior",o_next:"Próximo",follow:"Siga a missão",o_hint:"Arraste, use as setas ou clique para abrir"},
+en:{menu:"Menu",snd_on:"Turn sound on",snd_off:"Turn sound off",eco:"SONDA53 sites",s_hub:"SONDA53 Portal",s_hub_d:"The brand and the mission",s_ass:"SONDA53 Agency",s_ass_d:"Marketing, websites and video",s_edu:"SONDA53 EDU",s_edu_d:"Corporate training",s_esp:"SONDA E-sports",s_esp_d:"Live tournaments and fights",next:"Continue",back:"Back",send:"Launch",done:"Mission received, {n}.",done_n:"Prototype: no data was sent.",q1:"What should we call you?",q3:"Your best email or WhatsApp",play:"View",direct:"Rather talk directly?",wa:"Sales WhatsApp",all:"All",soon:"Team photos coming soon.",sample:"Sample projects. The real portfolio will come from the Drive folder.",close:"Close",cinema:"The project video plays here full screen, protected and not downloadable.",ask:"Request a proposal",consult:"On request",f_sites:"Sites",f_social:"Social",f_contact:"Contact",f_copy:"© 2026 SONDA53 · Design prototype",boot:"Tap to lift off · sound on",to_portal:"SONDA53 Portal",k_video:"Video",k_photo:"Photo",o_prev:"Previous",o_next:"Next",follow:"Follow the mission",o_hint:"Drag, use the arrows or click to open"},
+es:{menu:"Menú",snd_on:"Activar sonido",snd_off:"Desactivar sonido",eco:"Sitios de SONDA53",s_hub:"Portal SONDA53",s_hub_d:"La marca y la misión",s_ass:"SONDA53 Agencia",s_ass_d:"Marketing, webs y audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Capacitación para empresas",s_esp:"SONDA E-sports",s_esp_d:"Torneos y luchas en vivo",next:"Continuar",back:"Volver",send:"Lanzar",done:"Misión recibida, {n}.",done_n:"Prototipo: no se envió ningún dato.",q1:"¿Cómo te llamamos?",q3:"Tu mejor e-mail o WhatsApp",play:"Ver",direct:"¿Prefieres hablar directo?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos del equipo muy pronto.",sample:"Proyectos de ejemplo. El portafolio real vendrá de la carpeta de Drive.",close:"Cerrar",cinema:"Aquí el video del proyecto se ve a pantalla completa, protegido y sin descarga.",ask:"Pedir propuesta",consult:"A consultar",f_sites:"Sitios",f_social:"Redes",f_contact:"Contacto",f_copy:"© 2026 SONDA53 · Prototipo de diseño",boot:"Toca para despegar · sonido activado",to_portal:"Portal SONDA53",k_video:"Video",k_photo:"Foto",o_prev:"Anterior",o_next:"Siguiente",follow:"Sigue la misión",o_hint:"Arrastra, usa las flechas o haz clic para abrir"}};
 /* people: roles kept to similar length so cards side by side stay level */
 const PEOPLE={
  rafao:{n:"Rafão de Menezes",k:"Rafael",ig:"rafaodemenezes",i:"RM",r:["Sócio idealizador · comercial","Founding partner · sales","Socio fundador · comercial"]},
@@ -51,7 +51,7 @@ function start(cfg){
  ["pointerdown","keydown","touchend"].forEach(ev=>addEventListener(ev,unlock,{passive:true}));
  function setSnd(on){SND.on=on;try{localStorage.setItem("s53snd",on?"1":"0")}catch(e){}const b=$("#snd");if(b){b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",D()[on?"snd_off":"snd_on"])}if(SND.ctx){if(on&&SND.ctx.state==="suspended")SND.ctx.resume();SND.master.gain.setTargetAtTime(on?1:0,SND.ctx.currentTime,.12)}}
  $("#snd")?.addEventListener("click",()=>setSnd(!SND.on));
- let lastHov=null;const HOV=".btn,.card,.lang button,.chips button,.arrows button,.mate,.proj,.snd,.icon,.links a,.eco a,.soc,.backb,.o-bar button";
+ let lastHov=null;const HOV=".btn,.card,.lang button,.chips button,.arrows button,.mate,.proj,.snd,.icon,.links a,.eco a,.soc,.backb,.o-ui button";
  addEventListener("pointerover",e=>{const el=e.target.closest(HOV);if(el&&el!==lastHov)blip(el.matches(".card,.proj,.mate")?520:820);lastHov=el},{passive:true});
 
  /* ---------- render ---------- */
@@ -63,41 +63,51 @@ function start(cfg){
   f.querySelector(".fc").textContent=d["s_"+cfg.id]+" · "+d["s_"+cfg.id+"_d"];f.querySelector(".cp").textContent=d.f_copy;f.querySelector(".h1").textContent=d.f_sites;f.querySelector(".h2").textContent=d.f_social+" · "+d.f_contact;
   f.querySelector(".s").replaceChildren(...SITES.map(s=>{const a=document.createElement("a");a.href=s.href;a.dataset.go=s.vc;a.textContent=d["s_"+s.id];return a}));
   const r=f.querySelector(".r");r.dataset.social=cfg.id==="hub"?"all":cfg.id;r.classList.add("col");social(r)}
- /* ---------- orbit carousel: items stand on a circle in 3D; every 3 s the next one comes forward; hover pauses ---------- */
- const RINGS=new Set(),HOLD=3000;
+ /* ---------- continuous orbit: project cards circle a discreet golden planet, like worlds around a sun ---------- */
+ const RINGS=new Set(),LAP=40,TAU=Math.PI*2;
  function ring(box,items,reset){
-  let R=box._ring;
-  if(!R){R=box._ring={i:0,el:0,hover:false,vis:false,box,items:[]};RINGS.add(R);
+  let R=box._ring;const d=D();
+  if(!R){R=box._ring={th:0,spd:1,tgt:null,inert:0,hover:false,vis:false,box,items:[],cards:[],fly:null,drag:null,front:-1};RINGS.add(R);
    box.classList.add("orbit");box.tabIndex=0;
-   box.innerHTML='<div class="o-stage"><div class="o-spin"><div class="o-floor"></div></div></div><div class="o-bar glass"><button type="button" class="o-prev">←</button><div class="o-cap"><small class="l1"></small><h3 class="l1"></h3></div><span class="o-count"></span><button type="button" class="o-next">→</button><i class="o-prog"><b></b></i></div>';
-   const go=k=>{if(!k)return;R.i+=k;R.el=0;lay(R);blip(k>0?900:700)};
-   box.querySelector(".o-prev").onclick=()=>go(-1);box.querySelector(".o-next").onclick=()=>go(1);
-   box.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(1)}if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}});
-   const st=box.querySelector(".o-stage");
-   st.addEventListener("pointerenter",()=>{R.hover=true;box.classList.add("hold")});st.addEventListener("pointerleave",()=>{R.hover=false;box.classList.remove("hold")});
-   let sx=null,sw=false;st.addEventListener("pointerdown",e=>{sx=e.clientX;sw=false});
-   st.addEventListener("pointerup",e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>45){sw=true;go(dx<0?1:-1)}});
-   st.addEventListener("click",e=>{if(sw){e.stopPropagation();e.preventDefault();sw=false;return}const it=e.target.closest(".o-item");if(!it||it.classList.contains("front"))return;e.stopPropagation();const n=R.items.length,k=+it.dataset.k,cur=((R.i%n)+n)%n;let dl=k-cur;if(dl>n/2)dl-=n;if(dl<-n/2)dl+=n;go(dl)},true);
-   new IntersectionObserver(es=>es.forEach(x=>R.vis=x.isIntersecting),{threshold:.2}).observe(box);
-   new ResizeObserver(()=>lay(R)).observe(st);
+   box.innerHTML='<div class="o-sky"><div class="o-sun" aria-hidden="true"><span class="brand"></span></div></div><div class="o-ui"><button type="button" class="o-prev">←</button><span class="o-hint"></span><button type="button" class="o-next">→</button></div>';
+   const sky=box.querySelector(".o-sky");R.sky=sky;
+   box.querySelector(".o-prev").onclick=()=>step(R,-1);box.querySelector(".o-next").onclick=()=>step(R,1);
+   box.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();step(R,1)}if(e.key==="ArrowLeft"){e.preventDefault();step(R,-1)}if(e.key==="Enter"&&R.cards[R.front])openCin(R.cards[R.front])});
+   sky.addEventListener("pointerover",e=>{R.hover=!!e.target.closest(".o-card")});
+   sky.addEventListener("pointerleave",()=>{R.hover=false});
+   sky.addEventListener("pointerdown",e=>{if(e.button)return;R.drag={x:e.clientX,t:performance.now(),moved:0};R.inert=0;R.tgt=null;R.open=null});
+   addEventListener("pointermove",e=>{const g=R.drag;if(!g)return;const dx=e.clientX-g.x,now=performance.now(),dt=Math.max(8,now-g.t)/1000,dth=-dx/R.rx;g.moved+=Math.abs(dx);R.th+=dth;R.inert=R.inert*.5+(dth/dt)*.5;g.x=e.clientX;g.t=now;if(RM)draw(R)},{passive:true});
+   addEventListener("pointerup",()=>{const g=R.drag;if(!g)return;R.drag=null;if(g.moved>8){R.sup=true;setTimeout(()=>{R.sup=false},0)}else R.inert=0});
+   sky.addEventListener("click",e=>{if(R.sup)return;const c=e.target.closest(".o-card");if(!c)return;const st=TAU/R.cards.length;let t=+c.dataset.k*st;t+=Math.round((R.th-t)/TAU)*TAU;blip(900);if(RM){R.th=t;draw(R);openCin(c);return}R.tgt=t;R.open=c});
+   new IntersectionObserver(es=>es.forEach(x=>{R.vis=x.isIntersecting}),{threshold:.1}).observe(box);
+   new ResizeObserver(()=>measure(R)).observe(box);
   }
-  if(reset){R.i=0;R.el=0}
-  R.items=items;const d=D(),spin=box.querySelector(".o-spin");
-  box.querySelector(".o-prev").setAttribute("aria-label",d.o_prev);box.querySelector(".o-next").setAttribute("aria-label",d.o_next);
-  spin.querySelectorAll(".o-item").forEach(x=>x.remove());
-  items.forEach((it,k)=>{const a=document.createElement("article");a.className="o-item proj";a.dataset.k=k;a.style.setProperty("--art",it.art);a.innerHTML='<div class="art"></div><div class="sym"></div><span class="kind"></span><h3 class="sr"></h3>';a.querySelector(".kind").textContent=it.kind==="v"?"▶ "+d.k_video:d.k_photo;a.querySelector("h3").textContent=it.title;spin.append(a)});
-  lay(R);
+  box.querySelector(".o-prev").setAttribute("aria-label",d.o_prev);box.querySelector(".o-next").setAttribute("aria-label",d.o_next);box.querySelector(".o-hint").textContent=d.o_hint;
+  const apply=()=>{R.items=items;R.cards.forEach(c=>c.remove());R.cards=items.map((it,k)=>{const a=document.createElement("article");a.className="o-card proj";a.dataset.k=k;a.style.setProperty("--art",it.art);a.innerHTML='<div class="art"></div><div class="sym"></div><span class="kind"></span><div class="o-txt"><small class="l1"></small><h3 class="l2"></h3></div>';a.querySelector(".kind").textContent=it.kind==="v"?"▶ "+d.k_video:d.k_photo;a.querySelector("small").textContent=it.cat+" · "+(it.kind==="v"?d.k_video:d.k_photo);a.querySelector("h3").textContent=it.title;R.sky.append(a);return a});R.front=-1;measure(R)};
+  if(reset&&R.cards.length&&!RM){R.fly={t0:performance.now(),dir:"out",then:()=>{apply();R.tgt=null;R.fly={t0:performance.now(),dir:"in"}}}}
+  else{const first=!R.cards.length;apply();if(first&&!RM)R.fly={t0:performance.now(),dir:"in"}}
  }
- function lay(R){const box=R.box,n=R.items.length,spin=box.querySelector(".o-spin"),its=[...spin.querySelectorAll(".o-item")];if(!n||!its[0].offsetWidth)return;
-  const w=its[0].offsetWidth,h=its[0].offsetHeight,step=360/n,rad=n<3?w*.8:Math.max(w*.8,(w/2)/Math.tan(Math.PI/n)*1.2),cur=((R.i%n)+n)%n;
-  spin.style.transform=`translateZ(${-rad}px) rotateY(${-R.i*step}deg)`;
-  its.forEach((a,k)=>{let dd=Math.abs(k-cur);dd=Math.min(dd,n-dd);const f=dd===0;a.classList.toggle("front",f);f?a.setAttribute("data-play",""):a.removeAttribute("data-play");a.style.transform=`rotateY(${k*step}deg) translateZ(${rad+(f?w*.2:0)}px)`;const ang=dd*step;a.style.opacity=f?1:ang>=100?.05:1-ang/150;a.style.setProperty("--dim",Math.min(1,dd*.32))});
-  const fl=box.querySelector(".o-floor"),fs=rad*2+w*.9;fl.style.width=fl.style.height=fs+"px";fl.style.margin=`${-fs/2}px 0 0 ${-fs/2}px`;fl.style.top=(h+30)+"px";
-  const it=R.items[cur],d=D();box.querySelector(".o-cap small").textContent=it.cat+" · "+(it.kind==="v"?d.k_video:d.k_photo);box.querySelector(".o-cap h3").textContent=it.title;box.querySelector(".o-count").textContent=String(cur+1).padStart(2,"0")+" / "+String(n).padStart(2,"0");
+ function step(R,dir){const n=R.cards.length;if(!n)return;const st=TAU/n,base=R.tgt!=null?R.tgt:Math.round(R.th/st)*st;R.tgt=base+dir*st;R.open=null;R.inert=0;blip(dir>0?900:700);if(RM){R.th=R.tgt;R.tgt=null;draw(R)}}
+ function measure(R){const c=R.cards[0];R.W=R.box.clientWidth;R.H=R.sky.clientHeight;R.w=c?c.offsetWidth:200;R.h=c?c.offsetHeight:250;
+  const mob=R.W<700;R.rx=R.W*(mob?.62:.4);R.cy=R.H*.4;R.ry=Math.max(40,Math.min(R.H*.34,R.H-R.cy-R.h*.58-10,R.cy-R.h*.22-6));R.sky.style.setProperty("--cy",R.cy+"px");draw(R)}
+ function draw(R){const n=R.cards.length;if(!n||!R.rx)return;const st=TAU/n;let m=1,op=null;
+  if(R.fly){const k=Math.min(1,(performance.now()-R.fly.t0)/480),e=k*k*(3-2*k);if(R.fly.dir==="out"){m=1+.9*e;op=1-e}else{m=1+.9*(1-e);op=e}if(k>=1){const f=R.fly;R.fly=null;op=1;if(f.then){f.then();return}}}
+  let best=-2,bi=0;
+  R.cards.forEach((c,k)=>{const a=R.th-k*st,co=Math.cos(a),dz=(co+1)/2,s=.4+.72*Math.pow(dz,1.3),x=-R.rx*m*Math.sin(a),y=R.ry*m*co;
+   c.style.transform=`translate(${(x-R.w/2).toFixed(1)}px,${(y-R.h/2).toFixed(1)}px) scale(${s.toFixed(3)})`;c.style.zIndex=Math.round(dz*100);
+   const dim=(1-dz).toFixed(2),tx=Math.max(0,Math.min(1,(dz-.62)/.3)).toFixed(2);if(c._d!==dim){c.style.setProperty("--dim",dim);c._d=dim}if(c._t!==tx){c.style.setProperty("--tx",tx);c._t=tx}
+   if(op!=null)c.style.opacity=op===1?"":op;if(co>best){best=co;bi=k}});
+  if(R.front!==bi){R.front=bi;R.cards.forEach((c,k)=>c.classList.toggle("front",k===bi))}
  }
  let lastT=0;
- function ringTick(){const now=performance.now(),dt=Math.min(100,now-(lastT||now));lastT=now;const cinOpen=document.getElementById("cinema")?.hidden===false;
-  RINGS.forEach(R=>{if(!R.vis||R.hover||cinOpen||RM||document.hidden||R.items.length<2)return;R.el+=dt;if(R.el>=HOLD){R.i++;R.el=0;lay(R)}R.box.querySelector(".o-prog b").style.transform=`scaleX(${R.el/HOLD})`})}
+ function ringTick(){const now=performance.now(),dt=Math.min(.1,(now-(lastT||now))/1000);lastT=now;const cinOpen=document.getElementById("cinema")?.hidden===false;
+  RINGS.forEach(R=>{if(!R.cards.length)return;if(R.fly&&!R.vis){draw(R);return}if(!R.vis||document.hidden)return;
+   if(R.drag){draw(R);return}
+   if(R.tgt!=null){const df=R.tgt-R.th;R.th+=df*Math.min(1,dt*6);if(Math.abs(df)<.002){R.th=R.tgt;R.tgt=null;R.spd=0;if(R.open){openCin(R.open);R.open=null}}draw(R);return}
+   const want=R.hover||cinOpen?0:1;R.spd+=(want-R.spd)*Math.min(1,dt*(want?.9:4));
+   const boost=Math.min(Math.abs(vel)*.02,2.5);
+   R.th+=dt*R.spd*(TAU/LAP+boost)+R.inert*dt;R.inert*=Math.exp(-dt*2.2);if(Math.abs(R.inert)<.002)R.inert=0;
+   draw(R)})}
  function render(){const d=D();document.documentElement.lang=L==="pt"?"pt-BR":L;
   $$("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(typeof v==="string")el.textContent=v});
   $$("[data-ia]").forEach(el=>{const v=d[el.dataset.ia];if(v)el.setAttribute("aria-label",v)});
@@ -176,13 +186,14 @@ function start(cfg){
   if(t){tiltEl=t;const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;t.style.setProperty("--mx",x*100+"%");t.style.setProperty("--my",y*100+"%");if(!RM)t.style.transform=`rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*8}deg)`}
   const m=e.target.closest(".mag");if(magEl&&magEl!==m){magEl.style.transform="";magEl=null}
   if(m&&!RM){magEl=m;const r=m.getBoundingClientRect();m.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`}
-  const pl=e.target.closest("[data-play]");cur.classList.toggle("big",!!pl);cur.textContent=pl?D().play:"";
+  const pl=e.target.closest("[data-play],.o-card");cur.classList.toggle("big",!!pl);cur.textContent=pl?D().play:"";
  },{passive:true});
 
  /* ---------- cinema ---------- */
  const cin=document.createElement("div");cin.id="cinema";cin.hidden=true;cin.innerHTML='<div class="scr"><button class="btn sm ghost x" type="button"></button><div><h3></h3><p></p></div></div>';document.body.append(cin);
  const closeCin=()=>{cin.hidden=true};cin.addEventListener("click",e=>{if(e.target===cin||e.target.closest(".x"))closeCin()});addEventListener("keydown",e=>{if(e.key==="Escape")closeCin()});
- document.addEventListener("click",e=>{const pl=e.target.closest("[data-play]");if(!pl)return;const d=D();cin.querySelector(".scr").style.setProperty("--art",getComputedStyle(pl).getPropertyValue("--art"));cin.querySelector("h3").textContent=pl.querySelector("h3")?.textContent||"";cin.querySelector("p").textContent=d.cinema;cin.querySelector(".x").textContent=d.close+" ✕";cin.hidden=false;whoosh(.7,.12)});
+ function openCin(pl){const d=D();cin.querySelector(".scr").style.setProperty("--art",getComputedStyle(pl).getPropertyValue("--art"));cin.querySelector("h3").textContent=pl.querySelector("h3")?.textContent||"";cin.querySelector("p").textContent=d.cinema;cin.querySelector(".x").textContent=d.close+" ✕";cin.hidden=false;whoosh(.7,.12)}
+ document.addEventListener("click",e=>{const pl=e.target.closest("[data-play]");if(pl)openCin(pl)});
 
  /* ---------- carousels ---------- */
  $$(".carousel").forEach(c=>{const row=$(".row",c),mv=k=>{const it=row.querySelector(".proj");row.scrollBy({left:k*((it?it.offsetWidth:300)+20),behavior:"smooth"})};$("[data-prev]",c)?.addEventListener("click",()=>mv(-1));$("[data-next]",c)?.addEventListener("click",()=>mv(1));row.addEventListener("keydown",e=>{if(e.key==="ArrowRight")mv(1);if(e.key==="ArrowLeft")mv(-1)})});
