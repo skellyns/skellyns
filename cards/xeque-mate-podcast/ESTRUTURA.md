@@ -14,7 +14,7 @@ Card 16:9 que chama o público para o canal do YouTube do programa. Uma mensagem
 | 360p (SD) | 640 × 360 | 0,333 | sem rodapé |
 | 240p (SD) | 426 × 240 | 0,222 | só logo, título, botão e player |
 
-Exportação já configurada em cada frame: PNG 1× e PNG 2× (o 1080p em 2× sai em 3840 × 2160).
+Exportação já configurada em cada frame: JPG 1× e JPG 2× (o 1080p em 2× sai em 3840 × 2160).
 
 ## Marca (fonte: `materiais-matias-marinho`, GUIA-DE-MARCA.md)
 - Cores: marinho `#141F36` (fundo), amarelo `#FDC300`, claro `#EDEDED`, mais a barra do programa XM (Checkmate) `#2D5BE3`.
