@@ -18,6 +18,11 @@
 .trail{position:absolute;left:50%;top:50%;width:46%;height:10px;transform-origin:right center;border-radius:10px;background:linear-gradient(90deg,transparent,rgba(185,146,91,.25),rgba(230,201,154,.9));filter:blur(4px);will-change:transform}
 .hero-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;padding-bottom:40px}
 .hero-foot p{max-width:46ch;margin:0;color:var(--soft);font-size:17px}
+.hero-foot .follow{font:700 13px Inter;color:var(--accent2);margin:22px 0 10px}
+/* launch: the rocket lifts off from below the screen, bends into orbit and parks in the hero */
+.hero-foot,.marquee{transition:opacity .9s .2s,transform .9s .2s}
+body:not(.ready) .hero-foot{opacity:0;transform:translateY(20px)}
+.flame{position:absolute;left:50%;top:50%;width:min(14vw,160px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,rgba(255,240,210,.95),rgba(230,201,154,.55) 35%,rgba(185,146,91,0) 70%);filter:blur(6px);opacity:0;pointer-events:none;will-change:transform,opacity}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 /* portals */
 .portal{padding:28px}
@@ -65,7 +70,6 @@
 </style>
 
 <div id="sky"></div><canvas id="stars"></canvas><div id="led"></div><div id="cur"></div>
-<div id="boot" aria-hidden="true"><b id="count">3</b><small data-i="boot">Toque para decolar · som ligado</small></div>
 
 <header><nav class="nav glass">
   <a href="#top" class="brandbox" aria-label="SONDA53"><span class="brand"></span></a>
@@ -83,9 +87,9 @@
 <main id="top">
 <section class="band hero wrap" id="hero">
   <h1 data-split="h1">Lançamos marcas para além da órbita.</h1>
-  <div class="rocketbox" aria-hidden="true"><div class="trail" id="trail"></div><div class="rocket" id="rocket"></div></div>
+  <div class="rocketbox" aria-hidden="true"><div class="trail" id="trail"></div><div class="flame" id="flame"></div><div class="rocket" id="rocket"></div></div>
   <div class="hero-foot">
-    <p data-i="sub"></p>
+    <div class="hf-l"><p data-i="sub"></p><p class="follow" data-i="follow">Siga a missão</p><div data-social="all"></div></div>
     <div class="ctas"><a href="#orbitas" class="btn mag" data-i="b1">Escolher um site</a><a href="#sobre" class="btn ghost mag" data-i="b2">Nossa história</a></div>
   </div>
 </section>
@@ -183,18 +187,32 @@ const dict={
 pt:{n_mis:"Missão",n_ass:"Assessoria",n_crew:"Tripulação",n_cont:"Contato",cta_nav:"Escolher site",h1:"Lançamos marcas para além da órbita.",sub:"Uma marca, três operações: assessoria de marketing, educação corporativa e e-sports. Cada uma com o seu próprio site.",b1:"Escolher um site",b2:"Nossa história",marq:["Assessoria","EDU","E-sports","Sites","Tráfego","Rebranding","Treinamentos","Lutas ao vivo"],or_k:"Três operações, três sites",or_t:"Escolha a sua órbita.",p1_d:"Sites, redes sociais, tráfego pago, design, rebranding e audiovisual.",p2_d:"Treinamos equipes e montamos o marketing dentro da sua empresa.",p3_d:"Campeonatos de Free Fire e cobertura de lutas, do round ao replay.",p1_t:["Marketing","Audiovisual","Rebranding"],p2_t:["Treinamentos","Mentorias","Workshops"],p3_t:["Free Fire","Lutas","Transmissão"],enter:"Entrar no site →",st_t:"Telemetria da missão",s1:"Projetos entregues",s2:"Vídeos produzidos",s3:"Eventos cobertos",s4:"Sites, uma marca",st_n:"Os três primeiros números são exemplos, a confirmar com os sócios.",xv_k:"De onde vem o 53",xv_d:"Em 21 de fevereiro de 1990, o foguete Sonda 2 XV-53 foi o primeiro a decolar do Centro de Lançamento de Alcântara, no Maranhão. Subiu cerca de 101 km para estudar a ionosfera. A SONDA53 nasceu ali do lado e carrega o número dele no nome: cada marca que atendemos é um novo lançamento.",f1_l:"Data",f2_l:"Base",f2_v:"Alcântara, MA",f3_l:"Apogeu",alt_l:"altitude do XV-53",layers:["Troposfera","Estratosfera","Mesosfera","Ionosfera"],apo:"Apogeu do XV-53 · 101 km",mani:"Sonda é a nave que vai aonde ninguém foi. Explora, mede, transmite e volta com respostas. É assim que trabalhamos: com curiosidade, método e coragem para ir mais longe.",mani_gold:["ninguém","respostas.","coragem"],eq_t:"A tripulação",eq_d:"Quem pilota as três operações.",ct_t:"Pronto para decolar?",ct_d:"Três perguntas rápidas. Respondemos no seu idioma, de qualquer lugar do mundo.",q2h:"Com qual operação?",chips_h:["Assessoria","EDU","E-sports","Ainda não sei"]},
 en:{n_mis:"Mission",n_ass:"Agency",n_crew:"Crew",n_cont:"Contact",cta_nav:"Pick a site",h1:"We launch brands beyond orbit.",sub:"One brand, three operations: marketing agency, corporate education and e-sports. Each one with its own website.",b1:"Pick a site",b2:"Our story",marq:["Agency","EDU","E-sports","Websites","Traffic","Rebranding","Training","Live fights"],or_k:"Three operations, three sites",or_t:"Choose your orbit.",p1_d:"Websites, social media, paid traffic, design, rebranding and video.",p2_d:"We train teams and build the marketing department in your company.",p3_d:"Free Fire tournaments and fight coverage, from round to replay.",p1_t:["Marketing","Video","Rebranding"],p2_t:["Training","Mentoring","Workshops"],p3_t:["Free Fire","Fights","Streaming"],enter:"Enter the site →",st_t:"Mission telemetry",s1:"Projects delivered",s2:"Videos produced",s3:"Events covered",s4:"Sites, one brand",st_n:"The first three figures are samples, to be confirmed by the partners.",xv_k:"Where the 53 comes from",xv_d:"On 21 February 1990, the Sonda 2 XV-53 rocket became the first to lift off from the Alcântara Launch Center in Maranhão, Brazil. It climbed about 101 km to study the ionosphere. SONDA53 was born right next door and carries its number in its name: every brand we take on is a new launch.",f1_l:"Date",f2_l:"Base",f2_v:"Alcântara, Brazil",f3_l:"Apogee",alt_l:"XV-53 altitude",layers:["Troposphere","Stratosphere","Mesosphere","Ionosphere"],apo:"XV-53 apogee · 101 km",mani:"A probe is the craft that goes where no one has gone. It explores, measures, transmits and comes back with answers. That is how we work: with curiosity, method and the nerve to go further.",mani_gold:["no","answers.","nerve"],eq_t:"The crew",eq_d:"The people flying all three operations.",ct_t:"Ready for liftoff?",ct_d:"Three quick questions. We reply in your language, from anywhere in the world.",q2h:"Which operation?",chips_h:["Agency","EDU","E-sports","Not sure yet"]},
 es:{n_mis:"Misión",n_ass:"Agencia",n_crew:"Tripulación",n_cont:"Contacto",cta_nav:"Elegir sitio",h1:"Lanzamos marcas más allá de la órbita.",sub:"Una marca, tres operaciones: agencia de marketing, educación corporativa y e-sports. Cada una con su propio sitio.",b1:"Elegir un sitio",b2:"Nuestra historia",marq:["Agencia","EDU","E-sports","Webs","Tráfico","Rebranding","Capacitación","Luchas en vivo"],or_k:"Tres operaciones, tres sitios",or_t:"Elige tu órbita.",p1_d:"Webs, redes sociales, tráfico pago, diseño, rebranding y audiovisual.",p2_d:"Capacitamos equipos y armamos el marketing dentro de tu empresa.",p3_d:"Torneos de Free Fire y cobertura de luchas, del round al replay.",p1_t:["Marketing","Audiovisual","Rebranding"],p2_t:["Capacitación","Mentorías","Talleres"],p3_t:["Free Fire","Luchas","Transmisión"],enter:"Entrar al sitio →",st_t:"Telemetría de la misión",s1:"Proyectos entregados",s2:"Videos producidos",s3:"Eventos cubiertos",s4:"Sitios, una marca",st_n:"Las tres primeras cifras son ejemplos, por confirmar con los socios.",xv_k:"De dónde viene el 53",xv_d:"El 21 de febrero de 1990, el cohete Sonda 2 XV-53 fue el primero en despegar del Centro de Lanzamiento de Alcântara, en Maranhão, Brasil. Subió unos 101 km para estudiar la ionosfera. SONDA53 nació justo al lado y lleva su número en el nombre: cada marca que atendemos es un nuevo lanzamiento.",f1_l:"Fecha",f2_l:"Base",f2_v:"Alcântara, Brasil",f3_l:"Apogeo",alt_l:"altitud del XV-53",layers:["Troposfera","Estratosfera","Mesosfera","Ionosfera"],apo:"Apogeo del XV-53 · 101 km",mani:"Una sonda es la nave que va adonde nadie ha ido. Explora, mide, transmite y vuelve con respuestas. Así trabajamos: con curiosidad, método y valor para ir más lejos.",mani_gold:["nadie","respuestas.","valor"],eq_t:"La tripulación",eq_d:"Quienes pilotan las tres operaciones.",ct_t:"¿Listo para despegar?",ct_d:"Tres preguntas rápidas. Respondemos en tu idioma, desde cualquier lugar del mundo.",q2h:"¿Con qué operación?",chips_h:["Agencia","EDU","E-sports","Aún no sé"]}};
-let gauge,gfill,gline,probe,altEl,rk,tr,lastAlt=-1;
-S53.start({id:"hub",dict,tone:55,
+let gauge,gfill,gline,probe,altEl,rk,tr,fl,lastAlt=-1;
+const T0=performance.now(),LD=S53.RM?0:2600;
+/* cubic Bézier of the launch path, in px relative to the parked spot: straight up, then a gravity turn to 45° */
+const bz=(a,b,c,d,t)=>{const u=1-t;return u*u*u*a+3*u*u*t*b+3*u*t*t*c+t*t*t*d};
+const bzd=(a,b,c,d,t)=>{const u=1-t;return 3*u*u*(b-a)+6*u*t*(c-b)+3*t*t*(d-c)};
+const ease=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+S53.start({id:"hub",dict,tone:55,readyDelay:1500,
  build(d){
   $$("[data-tags]").forEach(b=>b.replaceChildren(...d[b.dataset.tags].map(t=>{const s=document.createElement("span");s.textContent=t;return s})));
   const LY=$("#layers");LY.textContent="";[[0,0],[12,1],[50,2],[85,3]].forEach(([km,i])=>{const x=document.createElement("div");x.className="layer";x.style.bottom=(km/120*100)+"%";x.textContent=d.layers[i];if(!km)x.style.borderBottom="0";LY.append(x)});
   const ap=document.createElement("div");ap.className="layer apo";ap.style.bottom=(101/120*100)+"%";ap.textContent=d.apo;LY.append(ap);
  },
  onFrame({mx,my,W,H,tt,vel}){
-  if(!rk){rk=$("#rocket");tr=$("#trail");gauge=$("#gauge");gfill=$("#gfill");gline=$("#gline");probe=$("#probe");altEl=$("#alt")}
-  const sy=scrollY,hx=(mx/W-.5)*40,hy=(my/H-.5)*30,lift=Math.min(sy*.9,900),bob=S53.RM?0:Math.sin(tt*2)*8;
-  rk.style.transform=`translate(${hx+lift*.6}px,${hy-lift+bob}px) rotate(${hx*.15}deg)`;
-  tr.style.transform=`translate(calc(-100% + ${hx+lift*.6-60}px),${hy-lift+bob+40}px) rotate(-35deg) scaleX(${1+Math.min(lift/300,1.5)+Math.abs(vel)*.02})`;
+  if(!rk){rk=$("#rocket");tr=$("#trail");fl=$("#flame");gauge=$("#gauge");gfill=$("#gfill");gline=$("#gline");probe=$("#probe");altEl=$("#alt")}
+  const now=performance.now(),k=LD?Math.min(1,(now-T0)/LD):1,e=ease(k),since=(now-T0-LD)/700,settle=Math.max(0,Math.min(1,since)),m=Math.min(W,H);
+  /* launch offset: from below-left of the screen, up, then curving into the parked spot */
+  const P=[[-.30*W,1.05*H],[-.30*W,.28*H],[-.14*m,.14*m],[0,0]];
+  const lx=bz(P[0][0],P[1][0],P[2][0],P[3][0],e),ly=bz(P[0][1],P[1][1],P[2][1],P[3][1],e);
+  const dx=bzd(P[0][0],P[1][0],P[2][0],P[3][0],e),dy=bzd(P[0][1],P[1][1],P[2][1],P[3][1],e);
+  const head=k<1?Math.atan2(dy,dx)*180/Math.PI+45:0,spd=k<1?Math.sin(Math.PI*Math.min(1,k*1.15)):0;
+  const sy=scrollY,hx=(mx/W-.5)*40*settle,hy=(my/H-.5)*30*settle,lift=Math.min(sy*.9,900),bob=S53.RM?0:Math.sin(tt*2)*8*settle;
+  const X=hx+lift*.6+lx,Y=hy-lift+bob+ly,rot=head*(1-settle*0)+hx*.15;
+  rk.style.transform=`translate(${X}px,${Y}px) rotate(${rot}deg)`;
+  tr.style.transform=`translate(calc(-100% + ${X-60}px),${Y+40}px) rotate(${-35+head}deg) scaleX(${1+Math.min(lift/300,1.5)+Math.abs(vel)*.02+spd*2.4})`;
+  tr.style.opacity=k<1?.5+spd*.5:1;
+  fl.style.opacity=k<1?.25+spd*.75:0;fl.style.transform=`translate(${X-70}px,${Y+60}px) scale(${.6+spd})`;
   const gr=gauge.getBoundingClientRect();if(gr.bottom>0&&gr.top<innerHeight){const k=Math.max(0,Math.min(1,(innerHeight*.85-gr.top)/(gr.height*.9))),e=1-(1-k)**2,alt=101*e,pc=alt/120*100+"%";gfill.style.height=pc;gline.style.height=pc;probe.style.bottom=pc;const a=Math.round(alt);if(a!==lastAlt){altEl.textContent=a;lastAlt=a}}
  }});
 }

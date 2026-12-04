@@ -8,9 +8,9 @@ const SITES=[
  {id:"edu",href:"edu.html",c:"linear-gradient(135deg,#E6C99A,#441A1B)",vc:"#2a0e10"},
  {id:"esp",href:"esports.html",c:"conic-gradient(from 200deg,#B9925B,#441A1B,#05080c,#B9925B)",vc:"#05080c"}];
 const COMMON={
-pt:{menu:"Menu",snd_on:"Ligar som",snd_off:"Desligar som",eco:"Sites da SONDA53",s_hub:"Portal SONDA53",s_hub_d:"A marca e a missão",s_ass:"SONDA53 Assessoria",s_ass_d:"Marketing, sites e audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Treinamentos para empresas",s_esp:"SONDA E-sports",s_esp_d:"Campeonatos e lutas ao vivo",next:"Continuar",back:"Voltar",send:"Lançar",done:"Missão recebida, {n}.",done_n:"Protótipo: nenhum dado foi enviado.",q1:"Como podemos te chamar?",q3:"Seu melhor e-mail ou WhatsApp",play:"Ver",direct:"Prefere falar direto?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos da equipe em breve.",sample:"Projetos de exemplo. O portfólio real virá da pasta do Drive.",close:"Fechar",cinema:"Aqui o vídeo do projeto toca em tela cheia, protegido e sem download.",ask:"Pedir proposta",consult:"Sob consulta",f_sites:"Sites",f_social:"Redes",f_contact:"Contato",f_copy:"© 2026 SONDA53 · Protótipo de design",boot:"Toque para decolar · som ligado"},
-en:{menu:"Menu",snd_on:"Turn sound on",snd_off:"Turn sound off",eco:"SONDA53 sites",s_hub:"SONDA53 Portal",s_hub_d:"The brand and the mission",s_ass:"SONDA53 Agency",s_ass_d:"Marketing, websites and video",s_edu:"SONDA53 EDU",s_edu_d:"Corporate training",s_esp:"SONDA E-sports",s_esp_d:"Live tournaments and fights",next:"Continue",back:"Back",send:"Launch",done:"Mission received, {n}.",done_n:"Prototype: no data was sent.",q1:"What should we call you?",q3:"Your best email or WhatsApp",play:"View",direct:"Rather talk directly?",wa:"Sales WhatsApp",all:"All",soon:"Team photos coming soon.",sample:"Sample projects. The real portfolio will come from the Drive folder.",close:"Close",cinema:"The project video plays here full screen, protected and not downloadable.",ask:"Request a proposal",consult:"On request",f_sites:"Sites",f_social:"Social",f_contact:"Contact",f_copy:"© 2026 SONDA53 · Design prototype",boot:"Tap to lift off · sound on"},
-es:{menu:"Menú",snd_on:"Activar sonido",snd_off:"Desactivar sonido",eco:"Sitios de SONDA53",s_hub:"Portal SONDA53",s_hub_d:"La marca y la misión",s_ass:"SONDA53 Agencia",s_ass_d:"Marketing, webs y audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Capacitación para empresas",s_esp:"SONDA E-sports",s_esp_d:"Torneos y luchas en vivo",next:"Continuar",back:"Volver",send:"Lanzar",done:"Misión recibida, {n}.",done_n:"Prototipo: no se envió ningún dato.",q1:"¿Cómo te llamamos?",q3:"Tu mejor e-mail o WhatsApp",play:"Ver",direct:"¿Prefieres hablar directo?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos del equipo muy pronto.",sample:"Proyectos de ejemplo. El portafolio real vendrá de la carpeta de Drive.",close:"Cerrar",cinema:"Aquí el video del proyecto se ve a pantalla completa, protegido y sin descarga.",ask:"Pedir propuesta",consult:"A consultar",f_sites:"Sitios",f_social:"Redes",f_contact:"Contacto",f_copy:"© 2026 SONDA53 · Prototipo de diseño",boot:"Toca para despegar · sonido activado"}};
+pt:{menu:"Menu",snd_on:"Ligar som",snd_off:"Desligar som",eco:"Sites da SONDA53",s_hub:"Portal SONDA53",s_hub_d:"A marca e a missão",s_ass:"SONDA53 Assessoria",s_ass_d:"Marketing, sites e audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Treinamentos para empresas",s_esp:"SONDA E-sports",s_esp_d:"Campeonatos e lutas ao vivo",next:"Continuar",back:"Voltar",send:"Lançar",done:"Missão recebida, {n}.",done_n:"Protótipo: nenhum dado foi enviado.",q1:"Como podemos te chamar?",q3:"Seu melhor e-mail ou WhatsApp",play:"Ver",direct:"Prefere falar direto?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos da equipe em breve.",sample:"Projetos de exemplo. O portfólio real virá da pasta do Drive.",close:"Fechar",cinema:"Aqui o vídeo do projeto toca em tela cheia, protegido e sem download.",ask:"Pedir proposta",consult:"Sob consulta",f_sites:"Sites",f_social:"Redes",f_contact:"Contato",f_copy:"© 2026 SONDA53 · Protótipo de design",boot:"Toque para decolar · som ligado",to_portal:"Portal SONDA53",k_video:"Vídeo",k_photo:"Foto",o_prev:"Anterior",o_next:"Próximo",follow:"Siga a missão"},
+en:{menu:"Menu",snd_on:"Turn sound on",snd_off:"Turn sound off",eco:"SONDA53 sites",s_hub:"SONDA53 Portal",s_hub_d:"The brand and the mission",s_ass:"SONDA53 Agency",s_ass_d:"Marketing, websites and video",s_edu:"SONDA53 EDU",s_edu_d:"Corporate training",s_esp:"SONDA E-sports",s_esp_d:"Live tournaments and fights",next:"Continue",back:"Back",send:"Launch",done:"Mission received, {n}.",done_n:"Prototype: no data was sent.",q1:"What should we call you?",q3:"Your best email or WhatsApp",play:"View",direct:"Rather talk directly?",wa:"Sales WhatsApp",all:"All",soon:"Team photos coming soon.",sample:"Sample projects. The real portfolio will come from the Drive folder.",close:"Close",cinema:"The project video plays here full screen, protected and not downloadable.",ask:"Request a proposal",consult:"On request",f_sites:"Sites",f_social:"Social",f_contact:"Contact",f_copy:"© 2026 SONDA53 · Design prototype",boot:"Tap to lift off · sound on",to_portal:"SONDA53 Portal",k_video:"Video",k_photo:"Photo",o_prev:"Previous",o_next:"Next",follow:"Follow the mission"},
+es:{menu:"Menú",snd_on:"Activar sonido",snd_off:"Desactivar sonido",eco:"Sitios de SONDA53",s_hub:"Portal SONDA53",s_hub_d:"La marca y la misión",s_ass:"SONDA53 Agencia",s_ass_d:"Marketing, webs y audiovisual",s_edu:"SONDA53 EDU",s_edu_d:"Capacitación para empresas",s_esp:"SONDA E-sports",s_esp_d:"Torneos y luchas en vivo",next:"Continuar",back:"Volver",send:"Lanzar",done:"Misión recibida, {n}.",done_n:"Prototipo: no se envió ningún dato.",q1:"¿Cómo te llamamos?",q3:"Tu mejor e-mail o WhatsApp",play:"Ver",direct:"¿Prefieres hablar directo?",wa:"WhatsApp comercial",all:"Todos",soon:"Fotos del equipo muy pronto.",sample:"Proyectos de ejemplo. El portafolio real vendrá de la carpeta de Drive.",close:"Cerrar",cinema:"Aquí el video del proyecto se ve a pantalla completa, protegido y sin descarga.",ask:"Pedir propuesta",consult:"A consultar",f_sites:"Sitios",f_social:"Redes",f_contact:"Contacto",f_copy:"© 2026 SONDA53 · Prototipo de diseño",boot:"Toca para despegar · sonido activado",to_portal:"Portal SONDA53",k_video:"Video",k_photo:"Foto",o_prev:"Anterior",o_next:"Siguiente",follow:"Sigue la misión"}};
 /* people: roles kept to similar length so cards side by side stay level */
 const PEOPLE={
  rafao:{n:"Rafão de Menezes",k:"Rafael",ig:"rafaodemenezes",i:"RM",r:["Sócio idealizador · comercial","Founding partner · sales","Socio fundador · comercial"]},
@@ -23,6 +23,12 @@ const PEOPLE={
  flop:{n:"Flop",k:"Cláudio",i:"F",r:["Editor de vídeo · podcasts","Video editor · podcasts","Editor de video · podcasts"]}};
 const PART={rafao:"radial-gradient(circle at 30% 20%,#E6C99A,transparent 55%),linear-gradient(150deg,#441A1B,#001F34)",jp:"conic-gradient(from 210deg at 60% 40%,#B9925B,#441A1B,#001F34,#B9925B)",greicy:"radial-gradient(circle at 70% 25%,#B9925B,transparent 55%),linear-gradient(160deg,#0d4a73,#001F34)",nathalie:"linear-gradient(160deg,#6b2a2c,#441A1B)",kimberly:"radial-gradient(circle at 80% 80%,#E6C99A,transparent 50%),#441A1B",lukas:"linear-gradient(160deg,#0a3a5c,#001F34)",bergs:"linear-gradient(200deg,#032a45,#000b14)",flop:"radial-gradient(circle at 50% 0%,#B9925B,transparent 60%),#2a0d0e"};
 const LI=["pt","en","es"];
+const ICO={ig:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.2" cy="6.8" r="1.1"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 19.5l1.2-3.6A7.8 7.8 0 1 1 8.4 18.5z"/><path class="f" d="M9.2 8.4c.2 3.1 3.3 6.2 6.4 6.4l1-1.5-2-1-.9.8a4.2 4.2 0 0 1-2.1-2.1l.8-.9-1-2z"/></svg>',
+ yt:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="f" d="M10 9.2v5.6l4.8-2.8z"/></svg>'};
+const SOC={ass:["ig","sondaassessoria"],edu:["ig","sonda53edu"],esp:["ig","sondaesports"]};
+function social(box){const v=box.dataset.social,list=(v==="all"?["ass","edu","esp"]:[v]).map(k=>SOC[k]).filter(Boolean);list.push(["wa","5598981603956"]);
+ box.classList.add("socials");box.replaceChildren(...list.map(([t,h])=>{const a=document.createElement("a");a.className="soc";a.target="_blank";a.rel="noopener";a.href=t==="ig"?"https://www.instagram.com/"+h+"/":"https://wa.me/"+h;a.setAttribute("aria-label",t==="ig"?"Instagram @"+h:"WhatsApp +55 98 98160-3956");a.innerHTML=ICO[t]+"<span></span>";a.querySelector("span").textContent=t==="ig"?"@"+h:"WhatsApp";return a}))}
 
 function start(cfg){
  let L="pt";try{const s=localStorage.getItem("s53lang");if(LI.includes(s))L=s}catch(e){}
@@ -45,7 +51,7 @@ function start(cfg){
  ["pointerdown","keydown","touchend"].forEach(ev=>addEventListener(ev,unlock,{passive:true}));
  function setSnd(on){SND.on=on;try{localStorage.setItem("s53snd",on?"1":"0")}catch(e){}const b=$("#snd");if(b){b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",D()[on?"snd_off":"snd_on"])}if(SND.ctx){if(on&&SND.ctx.state==="suspended")SND.ctx.resume();SND.master.gain.setTargetAtTime(on?1:0,SND.ctx.currentTime,.12)}}
  $("#snd")?.addEventListener("click",()=>setSnd(!SND.on));
- let lastHov=null;const HOV=".btn,.card,.lang button,.chips button,.arrows button,.mate,.proj,.snd,.icon,.links a,.eco a";
+ let lastHov=null;const HOV=".btn,.card,.lang button,.chips button,.arrows button,.mate,.proj,.snd,.icon,.links a,.eco a,.soc,.backb,.o-bar button";
  addEventListener("pointerover",e=>{const el=e.target.closest(HOV);if(el&&el!==lastHov)blip(el.matches(".card,.proj,.mate")?520:820);lastHov=el},{passive:true});
 
  /* ---------- render ---------- */
@@ -53,10 +59,45 @@ function start(cfg){
   if(p.ig){const l=document.createElement("a");l.href="https://www.instagram.com/"+p.ig+"/";l.target="_blank";l.rel="noopener";l.textContent="@"+p.ig;a.append(l)}else{const s=document.createElement("span");s.className="noig";a.append(s)}return a}
  function chips(box,arr){if(!Array.isArray(arr))return;const key=box.id||box.dataset.chips;if(!chipSel.has(key))chipSel.set(key,new Set());const sel=chipSel.get(key),single=box.hasAttribute("data-single");box.replaceChildren(...arr.map((c,i)=>{const b=document.createElement("button");b.type="button";b.textContent=c;b.setAttribute("aria-pressed",sel.has(i));b.onclick=()=>{if(single){sel.clear();box.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed","false"))}sel.has(i)&&!single?sel.delete(i):sel.add(i);b.setAttribute("aria-pressed",sel.has(i));box.dispatchEvent(new CustomEvent("pick",{detail:[...sel]}))};return b}))}
  function eco(){const box=$("#eco");if(!box)return;const d=D();box.replaceChildren(...SITES.map(s=>{const a=document.createElement("a");a.href=s.href;a.dataset.go=s.vc;if(s.id===cfg.id)a.setAttribute("aria-current","page");a.innerHTML='<span class="sw"></span><span><b></b><small></small></span>';a.querySelector(".sw").style.setProperty("--c",s.c);a.querySelector("b").textContent=d["s_"+s.id];a.querySelector("small").textContent=d["s_"+s.id+"_d"];return a}))}
- function foot(){const f=$("#foot");if(!f)return;const d=D();f.className="band";f.style.paddingBlock="40px";f.innerHTML='<div class="wrap"><div><span class="brand"></span><p class="fc" style="margin:0;max-width:36ch"></p><p class="cp note"></p></div><div><h4 class="h1"></h4><nav class="s"></nav></div><div><h4 class="h2"></h4><nav class="r"></nav></div></div>';
+ function foot(){const f=$("#foot");if(!f)return;const d=D();f.className="band";f.style.paddingBlock="40px";f.innerHTML='<div class="wrap"><div><span class="brand"></span><p class="fc" style="margin:0;max-width:36ch"></p><p class="cp note"></p></div><div><h4 class="h1"></h4><nav class="s"></nav></div><div><h4 class="h2"></h4><div class="r"></div></div></div>';
   f.querySelector(".fc").textContent=d["s_"+cfg.id]+" · "+d["s_"+cfg.id+"_d"];f.querySelector(".cp").textContent=d.f_copy;f.querySelector(".h1").textContent=d.f_sites;f.querySelector(".h2").textContent=d.f_social+" · "+d.f_contact;
   f.querySelector(".s").replaceChildren(...SITES.map(s=>{const a=document.createElement("a");a.href=s.href;a.dataset.go=s.vc;a.textContent=d["s_"+s.id];return a}));
-  f.querySelector(".r").replaceChildren(...[["@sondaassessoria","https://www.instagram.com/sondaassessoria/"],["@sonda53edu","https://www.instagram.com/sonda53edu/"],["@sondaesports","https://www.instagram.com/sondaesports/"],["WhatsApp +55 98 98160-3956","https://wa.me/5598981603956"]].map(([t,h])=>{const a=document.createElement("a");a.href=h;a.target="_blank";a.rel="noopener";a.textContent=t;return a}))}
+  const r=f.querySelector(".r");r.dataset.social=cfg.id==="hub"?"all":cfg.id;r.classList.add("col");social(r)}
+ /* ---------- orbit carousel: items stand on a circle in 3D; every 3 s the next one comes forward; hover pauses ---------- */
+ const RINGS=new Set(),HOLD=3000;
+ function ring(box,items,reset){
+  let R=box._ring;
+  if(!R){R=box._ring={i:0,el:0,hover:false,vis:false,box,items:[]};RINGS.add(R);
+   box.classList.add("orbit");box.tabIndex=0;
+   box.innerHTML='<div class="o-stage"><div class="o-spin"><div class="o-floor"></div></div></div><div class="o-bar glass"><button type="button" class="o-prev">←</button><div class="o-cap"><small class="l1"></small><h3 class="l1"></h3></div><span class="o-count"></span><button type="button" class="o-next">→</button><i class="o-prog"><b></b></i></div>';
+   const go=k=>{if(!k)return;R.i+=k;R.el=0;lay(R);blip(k>0?900:700)};
+   box.querySelector(".o-prev").onclick=()=>go(-1);box.querySelector(".o-next").onclick=()=>go(1);
+   box.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(1)}if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}});
+   const st=box.querySelector(".o-stage");
+   st.addEventListener("pointerenter",()=>{R.hover=true;box.classList.add("hold")});st.addEventListener("pointerleave",()=>{R.hover=false;box.classList.remove("hold")});
+   let sx=null,sw=false;st.addEventListener("pointerdown",e=>{sx=e.clientX;sw=false});
+   st.addEventListener("pointerup",e=>{if(sx==null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>45){sw=true;go(dx<0?1:-1)}});
+   st.addEventListener("click",e=>{if(sw){e.stopPropagation();e.preventDefault();sw=false;return}const it=e.target.closest(".o-item");if(!it||it.classList.contains("front"))return;e.stopPropagation();const n=R.items.length,k=+it.dataset.k,cur=((R.i%n)+n)%n;let dl=k-cur;if(dl>n/2)dl-=n;if(dl<-n/2)dl+=n;go(dl)},true);
+   new IntersectionObserver(es=>es.forEach(x=>R.vis=x.isIntersecting),{threshold:.2}).observe(box);
+   new ResizeObserver(()=>lay(R)).observe(st);
+  }
+  if(reset){R.i=0;R.el=0}
+  R.items=items;const d=D(),spin=box.querySelector(".o-spin");
+  box.querySelector(".o-prev").setAttribute("aria-label",d.o_prev);box.querySelector(".o-next").setAttribute("aria-label",d.o_next);
+  spin.querySelectorAll(".o-item").forEach(x=>x.remove());
+  items.forEach((it,k)=>{const a=document.createElement("article");a.className="o-item proj";a.dataset.k=k;a.style.setProperty("--art",it.art);a.innerHTML='<div class="art"></div><div class="sym"></div><span class="kind"></span><h3 class="sr"></h3>';a.querySelector(".kind").textContent=it.kind==="v"?"▶ "+d.k_video:d.k_photo;a.querySelector("h3").textContent=it.title;spin.append(a)});
+  lay(R);
+ }
+ function lay(R){const box=R.box,n=R.items.length,spin=box.querySelector(".o-spin"),its=[...spin.querySelectorAll(".o-item")];if(!n||!its[0].offsetWidth)return;
+  const w=its[0].offsetWidth,h=its[0].offsetHeight,step=360/n,rad=n<3?w*.8:Math.max(w*.8,(w/2)/Math.tan(Math.PI/n)*1.2),cur=((R.i%n)+n)%n;
+  spin.style.transform=`translateZ(${-rad}px) rotateY(${-R.i*step}deg)`;
+  its.forEach((a,k)=>{let dd=Math.abs(k-cur);dd=Math.min(dd,n-dd);const f=dd===0;a.classList.toggle("front",f);f?a.setAttribute("data-play",""):a.removeAttribute("data-play");a.style.transform=`rotateY(${k*step}deg) translateZ(${rad+(f?w*.2:0)}px)`;const ang=dd*step;a.style.opacity=f?1:ang>=100?.05:1-ang/150;a.style.setProperty("--dim",Math.min(1,dd*.32))});
+  const fl=box.querySelector(".o-floor"),fs=rad*2+w*.9;fl.style.width=fl.style.height=fs+"px";fl.style.margin=`${-fs/2}px 0 0 ${-fs/2}px`;fl.style.top=(h+30)+"px";
+  const it=R.items[cur],d=D();box.querySelector(".o-cap small").textContent=it.cat+" · "+(it.kind==="v"?d.k_video:d.k_photo);box.querySelector(".o-cap h3").textContent=it.title;box.querySelector(".o-count").textContent=String(cur+1).padStart(2,"0")+" / "+String(n).padStart(2,"0");
+ }
+ let lastT=0;
+ function ringTick(){const now=performance.now(),dt=Math.min(100,now-(lastT||now));lastT=now;const cinOpen=document.getElementById("cinema")?.hidden===false;
+  RINGS.forEach(R=>{if(!R.vis||R.hover||cinOpen||RM||document.hidden||R.items.length<2)return;R.el+=dt;if(R.el>=HOLD){R.i++;R.el=0;lay(R)}R.box.querySelector(".o-prog b").style.transform=`scaleX(${R.el/HOLD})`})}
  function render(){const d=D();document.documentElement.lang=L==="pt"?"pt-BR":L;
   $$("[data-i]").forEach(el=>{const v=d[el.dataset.i];if(typeof v==="string")el.textContent=v});
   $$("[data-ia]").forEach(el=>{const v=d[el.dataset.ia];if(v)el.setAttribute("aria-label",v)});
@@ -66,14 +107,20 @@ function start(cfg){
   $$("[data-crew]").forEach(box=>box.replaceChildren(...box.dataset.crew.split(",").map(mate)));
   $$("[data-chips]").forEach(box=>chips(box,d[box.dataset.chips]));
   $$("[data-mani]").forEach(m=>{const v=d[m.dataset.mani],g=d[m.dataset.mani+"_gold"]||[];m.replaceChildren();v.split(" ").forEach(w=>{const s=document.createElement("span");s.className="mw"+(g.includes(w)?" gold":"");s.textContent=w;m.append(s," ")})});
-  eco();foot();
+  eco();foot();$$("[data-social]").forEach(social);
   const b=$("#snd");if(b){b.setAttribute("aria-pressed",SND.on);b.setAttribute("aria-label",d[SND.on?"snd_off":"snd_on"])}
-  cfg.build&&cfg.build(d,L,{chips,mate});
+  cfg.build&&cfg.build(d,L,{chips,mate,ring});
  }
  $$(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("s53lang",L)}catch(e){}render();document.body.classList.add("ready")});
  $("#menu")?.addEventListener("click",()=>$("#links").classList.toggle("open"));
  $("#ecoBtn")?.addEventListener("click",e=>{e.stopPropagation();const p=$("#eco"),o=p.hidden;p.hidden=!o;$("#ecoBtn").setAttribute("aria-expanded",o)});
  document.addEventListener("click",e=>{const p=$("#eco");if(p&&!p.hidden&&!e.target.closest("#eco,#ecoBtn")){p.hidden=true;$("#ecoBtn").setAttribute("aria-expanded","false")}});
+ /* back buttons on every inner page + a floating one when scrolled */
+ const PG=$$("[data-page]");
+ PG.forEach((p,k)=>{if(!k)return;const b=p.querySelector(".band");if(!b)return;const w=document.createElement("div");w.className="wrap backrow";const a=document.createElement("a");a.className="backb";a.href="#"+PG[0].dataset.page;a.dataset.back="";a.dataset.i="back";w.append(a);b.prepend(w)});
+ let fab=null;if(PG.length){fab=document.createElement("a");fab.id="backfab";fab.className="backb glass";fab.href="#"+PG[0].dataset.page;fab.dataset.back="";fab.dataset.i="back";document.body.append(fab)}
+ const hist=[];
+ document.addEventListener("click",e=>{const a=e.target.closest("[data-back]");if(!a)return;e.preventDefault();hist.pop();const t=hist.pop()||PG[0].dataset.page;location.hash=t});
  render();
 
  /* ---------- veil between sites ---------- */
@@ -86,6 +133,7 @@ function start(cfg){
  function route(first){if(!pages.length){$$("[data-n]").forEach(b=>io.observe(b));return}let id=location.hash.slice(1);if(!pages.some(p=>p.dataset.page===id))id=pages[0].dataset.page;
   pages.forEach(p=>p.classList.toggle("on",p.dataset.page===id));$$("[data-nav]").forEach(a=>a.getAttribute("href")==="#"+id?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   $("#links")?.classList.remove("open");if(!first){scrollTo({top:0,behavior:"instant"});warpT=performance.now();warp=1;whoosh(.6,.08)}
+  if(hist[hist.length-1]!==id)hist.push(id);document.body.dataset.pg=id===pages[0].dataset.page?"first":"inner";
   const pg=pages.find(p=>p.dataset.page===id);$$("[data-n]",pg).forEach(b=>{if(!RM)b.textContent="0";io.observe(b)});cfg.onRoute&&cfg.onRoute(id)}
  addEventListener("hashchange",()=>route(false));
  document.addEventListener("click",e=>{const a=e.target.closest("[data-pick]");if(!a)return;const [box,idx]=a.dataset.pick.split(":"),el=$("#"+box);if(!el)return;const sel=chipSel.get(box)||new Set();sel.clear();sel.add(+idx);chipSel.set(box,sel);el.querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-pressed",i===+idx))});
@@ -93,7 +141,7 @@ function start(cfg){
 
  /* ---------- boot ---------- */
  const boot=$("#boot");const ready=()=>{document.body.classList.add("ready");boot&&boot.classList.add("off")};
- if(boot&&!RM){let n=3;const iv=setInterval(()=>{n--;if(n<=0){clearInterval(iv);ready()}else $("#count").textContent=n},450);boot.onclick=()=>{clearInterval(iv);ready()}}else{boot&&(boot.hidden=true);requestAnimationFrame(ready)}
+ if(boot&&!RM){let n=3;const iv=setInterval(()=>{n--;if(n<=0){clearInterval(iv);ready()}else $("#count").textContent=n},450);boot.onclick=()=>{clearInterval(iv);ready()}}else{boot&&(boot.hidden=true);setTimeout(ready,RM?0:(cfg.readyDelay||0))}
 
  /* ---------- sky, stars, LED, cursor ---------- */
  const cv=$("#stars"),cx=cv.getContext("2d");let W,H,stars=[],seed=53;
@@ -115,6 +163,7 @@ function start(cfg){
   mq-=1+Math.abs(vel)*.4;$$("[data-marq]").forEach(tk=>{const half=tk.scrollWidth/2;if(half&&-mq>half)mq+=half;tk.style.transform=`translateX(${mq}px)`});
   const mid=innerHeight*.62;$$(".mw").forEach(w=>{const r=w.getBoundingClientRect();w.classList.toggle("lit",r.top<mid)});
   if(SND.f&&SND.on&&(fc++%6===0))SND.f.frequency.setTargetAtTime(260+p*700+Math.min(Math.abs(vel)*25,1100)+warp*900,SND.ctx.currentTime,.25);
+  ringTick();if(fab)fab.classList.toggle("show",document.body.dataset.pg==="inner"&&sy>380);
   cfg.onFrame&&cfg.onFrame({p,vel,mx,my,tt,W,H});
   if(!RM)requestAnimationFrame(frame);
  }

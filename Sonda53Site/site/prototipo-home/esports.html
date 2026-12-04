@@ -3,61 +3,144 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SONDA E-sports</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared/core.css">
 <style>
-/* E-sports: near-black, gold and a live red; a broadcast screen is the picture */
-:root{--ground:#05080c;--led:229,72,77;--live:#e5484d}
+/* VOICE occasion: a game, not a brochure
+   IDEA the site is a fighting/battle-royale game UI: HUD brackets, character select, loadout, stages
+   PICTURE the live broadcast screen with health bars, round clock and a YouTube slot
+   COLOUR near-black ground, live red #e5484d leads, gold supports, cold blue for the blue corner
+   TYPE Chakra Petch (game HUD) + Inter
+   LAYOUT laptop: title + level bar left, broadcast right; phone: title, broadcast, then the rest */
+:root{--ground:#05080c;--led:229,72,77;--live:#e5484d;--blue:#3b82f6;--accent:#e5484d;--accent2:#E6C99A;--cut:14px}
+body::after{content:"";position:fixed;inset:0;z-index:29;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 1px,transparent 1px 3px)}
+h1,h2,h3,.gfont{font-family:"Chakra Petch",Sora,sans-serif;letter-spacing:0;text-transform:uppercase}
+h2{font-size:clamp(30px,4.6vw,54px);line-height:1}
+.kick{font:700 13px "Chakra Petch";letter-spacing:.14em;text-transform:uppercase;color:var(--live)}
+.kick::before{content:"◆ ";color:var(--accent2)}
+.btn{border-radius:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);font:700 15px "Chakra Petch";letter-spacing:.08em;text-transform:uppercase;background:linear-gradient(135deg,#ff6b6f,var(--live));color:#fff}
+.btn.ghost{background:rgba(255,255,255,.06);border:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.nav .btn.sm{font-size:13px}
+.hud{--c:var(--accent2);position:relative;background:
+ linear-gradient(var(--c),var(--c)) top left/20px 2px no-repeat,linear-gradient(var(--c),var(--c)) top left/2px 20px no-repeat,
+ linear-gradient(var(--c),var(--c)) bottom right/20px 2px no-repeat,linear-gradient(var(--c),var(--c)) bottom right/2px 20px no-repeat,
+ rgba(12,16,22,.8);border:1px solid rgba(255,255,255,.08);clip-path:polygon(0 0,calc(100% - var(--cut)) 0,100% var(--cut),100% 100%,var(--cut) 100%,0 calc(100% - var(--cut)));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center;min-height:92svh}
-.hero h1{font-size:clamp(44px,6.8vw,96px);font-weight:800;max-width:10ch;text-transform:none}
+.hero h1{font-size:clamp(42px,6.4vw,92px);font-weight:700;line-height:.95;max-width:9ch}
 .glitch{position:relative}
 .glitch::before,.glitch::after{content:attr(data-text);position:absolute;inset:0;pointer-events:none;opacity:0}
 .ready .glitch::before{color:var(--live);animation:gl1 3.2s infinite steps(1)}
-.ready .glitch::after{color:var(--ouro2);animation:gl2 3.2s infinite steps(1)}
+.ready .glitch::after{color:var(--accent2);animation:gl2 3.2s infinite steps(1)}
 @keyframes gl1{0%,88%,100%{opacity:0;transform:none}90%{opacity:.8;transform:translate(-4px,2px);clip-path:inset(10% 0 60% 0)}94%{opacity:.8;transform:translate(3px,-2px);clip-path:inset(55% 0 20% 0)}}
 @keyframes gl2{0%,89%,100%{opacity:0;transform:none}91%{opacity:.7;transform:translate(4px,0);clip-path:inset(30% 0 40% 0)}95%{opacity:.7;transform:translate(-3px,1px);clip-path:inset(70% 0 5% 0)}}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.screen{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:radial-gradient(circle at 70% 30%,rgba(185,146,91,.35),transparent 55%),radial-gradient(circle at 20% 80%,rgba(68,26,27,.9),transparent 60%),#0b0f14;border:1px solid var(--edge)}
-.screen::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.035) 0 2px,transparent 2px 4px);pointer-events:none}
-.scr-top{position:absolute;top:14px;left:16px;right:16px;display:flex;justify-content:space-between;font:700 12px Inter;letter-spacing:.04em}
-.live{display:flex;gap:7px;align-items:center;background:var(--live);color:#fff;padding:5px 10px;border-radius:6px}
+.lvl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;align-items:center;margin-top:32px;max-width:440px;padding:14px 18px}
+.lvl b{font:700 22px "Chakra Petch";color:var(--accent2)}
+.lvl .xp{height:10px;background:rgba(255,255,255,.08);clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
+.lvl .xp i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent2),var(--live));transition:width 2s cubic-bezier(.2,.8,.2,1)}
+.ready .lvl .xp i{width:78%}
+.lvl small{grid-column:1/-1;color:var(--soft);font:600 12px "Chakra Petch";letter-spacing:.08em;text-transform:uppercase}
+/* broadcast screen */
+.screen{position:relative;aspect-ratio:16/10;overflow:hidden;background:radial-gradient(circle at 70% 30%,rgba(185,146,91,.3),transparent 55%),radial-gradient(circle at 20% 80%,rgba(68,26,27,.9),transparent 60%),#0b0f14;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px));box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.screen::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 4px);pointer-events:none}
+.scr-top{position:absolute;top:12px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;font:700 12px "Chakra Petch";letter-spacing:.08em;z-index:2}
+.live{display:flex;gap:7px;align-items:center;background:var(--live);color:#fff;padding:5px 10px;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
 .live::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;animation:blink 1s steps(2) infinite}
 @keyframes blink{50%{opacity:.2}}
-.view{color:var(--soft);padding:5px 0}
-.clock{position:absolute;left:50%;top:44%;translate:-50% -50%;text-align:center}
-.clock b{display:block;font:800 clamp(56px,9vw,120px)/1 Sora;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
-.clock span{font:700 13px Inter;color:var(--ouro2);letter-spacing:.06em}
-.corners{position:absolute;left:16px;right:16px;bottom:70px;display:flex;justify-content:space-between;font:700 13px Sora}
-.corners i{font-style:normal;display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:8px;vertical-align:middle}
-.third{position:absolute;left:16px;bottom:16px;right:16px;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;font-size:13px}
-.third b{font-family:Sora}
-.mod{padding:22px;border-radius:20px;cursor:default}
-.mod .ic{font:800 34px Sora;color:var(--ouro2);margin-bottom:10px;line-height:1}
-.mod h3{font-size:20px;margin-bottom:6px}
-.mod p{margin:0;color:var(--soft);font-size:14px}
-.mod.on{border-color:var(--ouro2)}
+.src{display:flex;border:1px solid rgba(255,255,255,.2)}
+.src button{background:none;border:0;color:var(--soft);font:700 11px "Chakra Petch";letter-spacing:.08em;padding:6px 9px;cursor:pointer;text-transform:uppercase}
+.src button[aria-pressed=true]{background:#fff;color:#05080c}
+.view{color:var(--soft)}
+.hp{position:absolute;top:48px;left:14px;right:14px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;z-index:2}
+.hpb{height:14px;background:rgba(255,255,255,.1);position:relative;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
+.hpb i{position:absolute;top:0;bottom:0;transition:width .4s}
+.hpb.a i{right:0;background:linear-gradient(90deg,#1e3a8a,var(--blue))}
+.hpb.b i{left:0;background:linear-gradient(90deg,var(--live),#ff8f6b)}
+.hp small{display:block;font:700 11px "Chakra Petch";letter-spacing:.06em;margin-bottom:4px;text-transform:uppercase}
+.hp .b small{text-align:right}
+.clock{text-align:center;min-width:86px}
+.clock b{display:block;font:700 clamp(26px,3.2vw,40px)/1 "Chakra Petch";font-variant-numeric:tabular-nums}
+.clock span{font:700 10px "Chakra Petch";color:var(--accent2);letter-spacing:.1em}
+.vs{position:absolute;left:50%;top:56%;translate:-50% -50%;font:700 clamp(56px,10vw,130px)/1 "Chakra Petch";color:rgba(255,255,255,.08);letter-spacing:-.02em}
+.combo{position:absolute;left:12%;top:44%;font:700 clamp(18px,2.4vw,28px) "Chakra Petch";color:var(--accent2);text-shadow:0 0 18px rgba(230,201,154,.6);opacity:0}
+.combo.pop{animation:pop 1.1s ease-out}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}20%{opacity:1;transform:scale(1.1)}100%{opacity:0;transform:translateY(-24px)}}
+.third{position:absolute;left:14px;bottom:14px;right:14px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;font:600 13px "Chakra Petch";letter-spacing:.06em;text-transform:uppercase;z-index:2}
+.third b{color:var(--live)}
+.screen.yton .hp,.screen.yton .third,.screen.yton .vs,.screen.yton .combo{display:none}
+.yt{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:10px;text-align:center;padding:60px 24px;background:radial-gradient(circle at 50% 40%,rgba(229,72,77,.25),transparent 60%),#07090d;z-index:1}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.yt .play{width:72px;height:50px;display:grid;place-items:center;background:var(--live);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.yt .play::after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.yt b{font:700 18px "Chakra Petch";text-transform:uppercase;letter-spacing:.06em}
+.yt small{color:var(--soft);max-width:40ch}
+.ytnote{display:flex;gap:10px;align-items:center;margin-top:12px;color:var(--soft);font-size:13px}
+.ytnote svg{width:22px;height:22px;flex:none;fill:none;stroke:var(--live);stroke-width:1.8}.ytnote svg .f{fill:var(--live);stroke:none}
+/* character select */
+.sel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.fighter{padding:20px 18px 18px;cursor:pointer;transition:transform .3s}
+.fighter:hover,.fighter.on{transform:translateY(-6px)}
+.fighter.on{--c:var(--live)}
+.fighter .tag{position:absolute;top:12px;right:14px;font:700 11px "Chakra Petch";letter-spacing:.1em;color:#fff;background:var(--live);padding:3px 8px;opacity:0;transition:opacity .3s}
+.fighter.on .tag{opacity:1}
+.fighter .ic{font:700 clamp(40px,5vw,64px)/1 "Chakra Petch";color:var(--accent2);margin-bottom:10px}
+.fighter.on .ic{color:#fff;text-shadow:0 0 24px rgba(229,72,77,.8)}
+.fighter h3{font-size:20px;margin-bottom:6px}
+.fighter p{margin:0;color:var(--soft);font-size:14px}
+.stt{display:grid;gap:7px;margin-top:16px}
+.stt div{display:grid;grid-template-columns:76px minmax(0,1fr);gap:8px;align-items:center;font:600 11px "Chakra Petch";letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.stt i{height:6px;background:rgba(255,255,255,.1);position:relative}
+.stt i b{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,var(--accent2),var(--live))}
+/* loadout */
+.load{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.slot{padding:20px}
+.slot .gl{width:54px;height:54px;display:grid;place-items:center;font:700 22px "Chakra Petch";background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);margin-bottom:14px;color:var(--accent2)}
+.slot .rar{display:inline-block;font:700 10px "Chakra Petch";letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;margin-bottom:10px}
+.slot h3{font-size:19px;margin-bottom:6px}
+.slot p{margin:0;color:var(--soft);font-size:14px}
+.r0 .rar{background:#E6C99A;color:#05080c}.r1 .rar{background:var(--live)}.r2 .rar{background:#8b5cf6}.r3 .rar{background:var(--blue)}
+/* season scoreboard */
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.score .hud{padding:22px}
+.score b{display:block;font:700 clamp(40px,5vw,62px)/1 "Chakra Petch";color:#fff;font-variant-numeric:tabular-nums}
+.score span{color:var(--soft);font:600 13px "Chakra Petch";letter-spacing:.06em;text-transform:uppercase}
+/* press start */
+.start{padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;--c:var(--live)}
+.start .ps{font:700 14px "Chakra Petch";letter-spacing:.2em;color:var(--live);animation:blink 1.1s steps(2) infinite;margin:0 0 10px}
+/* matches */
 .agenda{margin-top:36px;display:grid;gap:12px}
-.ev{display:grid;grid-template-columns:150px minmax(0,1fr) 170px 150px;gap:16px;align-items:center;border-radius:18px;padding:18px 22px}
-.ev .dt{font:800 16px Sora;color:var(--ouro2)}
-.ev h3{font-size:18px}
-.ev .st{font-size:13px;font-weight:600;color:var(--soft)}
-.ev .tag{justify-self:end;font-size:12px;font-weight:700;padding:6px 10px;border-radius:999px;border:1px solid var(--edge)}
-.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px;position:relative}
-.tl div{border-top:2px solid var(--ouro);padding-top:18px}
-.tl b{font:800 30px Sora;color:var(--ouro2)}
-.tl h3{font-size:20px;margin:8px 0 6px}
-.tl p{margin:0;color:var(--soft)}
-.cta-band{border-radius:28px;padding:clamp(28px,5vw,56px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;background:linear-gradient(120deg,rgba(229,72,77,.18),rgba(185,146,91,.18))}
-@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.ev{grid-template-columns:minmax(0,1fr) auto}.ev .st{display:none}.ev .dt{grid-column:1/-1}.tl{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.corners{bottom:64px;font-size:11px}.third{font-size:11px}}
+.match{display:grid;grid-template-columns:110px 70px minmax(0,1fr) 170px 140px;gap:16px;align-items:center;padding:16px 22px}
+.match .stg{font:700 12px "Chakra Petch";letter-spacing:.12em;color:var(--live)}
+.match .ic{font:700 22px "Chakra Petch";color:var(--accent2)}
+.match h3{font-size:19px}
+.match .st{font:600 13px "Chakra Petch";letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.match .tag{justify-self:end;font:700 11px "Chakra Petch";letter-spacing:.1em;text-transform:uppercase;padding:6px 10px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
+/* levels */
+.lv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
+.lv .hud{padding:22px}
+.lv b{font:700 13px "Chakra Petch";letter-spacing:.12em;color:var(--live)}
+.lv h3{font-size:24px;margin:8px 0 6px}
+.lv p{margin:0;color:var(--soft)}
+.lv .ok{display:inline-block;margin-top:14px;font:700 11px "Chakra Petch";letter-spacing:.1em;text-transform:uppercase;color:#05080c;background:var(--accent2);padding:3px 8px}
+/* stage banner on page change */
+#stage{position:fixed;left:0;right:0;top:44%;z-index:65;pointer-events:none;text-align:center;font:700 clamp(30px,6vw,72px) "Chakra Petch";text-transform:uppercase;letter-spacing:.04em;color:#fff;background:linear-gradient(90deg,transparent,rgba(229,72,77,.85) 20%,rgba(229,72,77,.85) 80%,transparent);padding:14px 0;transform:scaleY(0);opacity:0}
+#stage small{display:block;font-size:13px;letter-spacing:.3em;color:#05080c}
+#stage.go{animation:stg .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes stg{0%{transform:scaleY(0);opacity:1}18%{transform:scaleY(1)}75%{transform:scaleY(1);opacity:1}100%{transform:scaleY(0);opacity:0}}
+.orbit .o-item{border-radius:0;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,16px 100%,0 calc(100% - 16px))}
+.o-bar,.mform{border-radius:0}
+.mate{border-radius:0}.mate .ph{border-radius:0}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.sel,.load,.score{grid-template-columns:repeat(2,minmax(0,1fr))}.match{grid-template-columns:auto minmax(0,1fr) auto}.match .st,.match .stg{display:none}.lv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hp{top:44px;gap:8px}.hp small{font-size:9px}.clock{min-width:60px}.third{font-size:11px}.src button{padding:5px 6px;font-size:10px}.view{display:none}.sel,.load{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head><body>
 <div id="sky"></div><canvas id="stars"></canvas><div id="led"></div><div id="cur"></div>
+<div id="stage" aria-hidden="true"><small></small><span></span></div>
 
 <header><nav class="nav glass">
   <a href="index.html" data-go="#001F34" class="brandbox" aria-label="Portal SONDA53"><span class="brand"></span><span class="sub">E-sports</span></a>
   <div class="links" id="links">
-    <a href="#inicio" data-nav data-i="n1">Início</a><a href="#eventos" data-nav data-i="n2">Eventos</a><a href="#portfolio" data-nav data-i="n3">Portfólio</a><a href="#sobre" data-nav data-i="n4">Sobre</a><a href="#contato" data-nav data-i="n5">Contato</a>
+    <a href="#inicio" data-nav data-i="n1">Início</a><a href="#eventos" data-nav data-i="n2">Eventos</a><a href="#portfolio" data-nav data-i="n3">Replays</a><a href="#sobre" data-nav data-i="n4">Sobre</a><a href="#contato" data-nav data-i="n5">Contato</a>
   </div>
   <div class="lang" role="group" aria-label="Idioma"><button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button></div>
   <button class="icon" id="ecoBtn" aria-expanded="false" data-ia="eco"><span class="dots"><i></i><i></i><i></i><i></i></span></button>
@@ -71,69 +154,80 @@
 <section class="page" data-page="inicio">
   <div class="band"><div class="wrap hero">
     <div>
-      <p class="kick">SONDA E-sports</p>
+      <p class="kick" data-i="p1">Player 1 · pronto</p>
       <h1 class="glitch" id="gh" data-split="h1"></h1>
       <p class="lead" data-i="h1_d"></p>
-      <div class="ctas"><a href="#eventos" class="btn mag" data-i="b1">Ver eventos</a><a href="#portfolio" class="btn ghost mag" data-i="b2">Ver coberturas</a></div>
+      <div class="ctas"><a href="#eventos" class="btn mag" data-i="b1">Ver eventos</a><a href="#portfolio" class="btn ghost mag" data-i="b2">Ver replays</a></div>
+      <div class="lvl hud"><b>LV 53</b><div class="xp"><i></i></div><small data-i="lv_n">Próximo nível: o seu evento</small></div>
     </div>
-    <div class="screen" aria-hidden="true">
-      <div class="scr-top"><span class="live">LIVE</span><span class="view"><span id="viewers">1.204</span> <span data-i="watching">assistindo</span></span></div>
-      <div class="clock"><b id="clock">03:00</b><span id="round">ROUND 1/3</span></div>
-      <div class="corners"><span><i style="background:#2f6fd6"></i><span data-i="blue">Canto azul</span></span><span><span data-i="red">Canto vermelho</span><i style="background:var(--live);margin:0 0 0 8px"></i></span></div>
-      <div class="third glass"><b>SONDA E-sports</b><span id="modlbl">Muay thai</span><span data-i="cams">4 câmeras</span></div>
+    <div>
+      <div class="screen" id="screen">
+        <div class="scr-top"><span class="live">LIVE</span><div class="src" role="group" aria-label="YouTube"><button type="button" data-src="live" aria-pressed="true" data-i="src_live">Ao vivo</button><button type="button" data-src="last" aria-pressed="false" data-i="src_last">Último vídeo</button></div><span class="view"><span id="viewers">1.204</span> <span data-i="watching">assistindo</span></span></div>
+        <div class="hp"><div class="a"><small data-i="blue">Canto azul</small><div class="hpb a"><i id="hpA" style="width:100%"></i></div></div><div class="clock"><b id="clock">03:00</b><span id="round">ROUND 1/3</span></div><div class="b"><small data-i="red">Canto vermelho</small><div class="hpb b"><i id="hpB" style="width:100%"></i></div></div></div>
+        <div class="vs">VS</div>
+        <div class="combo" id="combo"></div>
+        <div class="third hud"><b>SONDA E-sports</b><span id="modlbl">Muay thai</span><span data-i="cams">4 câmeras</span></div>
+        <div class="yt" id="yt" hidden><div class="play"></div><b data-i="yt_t">Último vídeo do canal</b><small data-i="yt_d"></small></div>
+      </div>
+      <p class="ytnote"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="f" d="M10 9.2v5.6l4.8-2.8z"/></svg><span data-i="yt_n"></span></p>
     </div>
   </div></div>
-  <div class="marquee" aria-hidden="true"><div class="track" data-marq="marq"></div></div>
+  <div class="marquee" aria-hidden="true"><div class="track gfont" data-marq="marq"></div></div>
   <div class="band"><div class="wrap">
+    <p class="kick" data-i="md_k">Selecione a modalidade</p>
     <h2 data-i="md_t">Do controle ao tatame.</h2>
-    <div class="grid4" id="mods"></div>
+    <div class="sel" id="mods"></div>
   </div></div>
   <div class="band"><div class="wrap">
+    <p class="kick" data-i="dl_k">Loadout do evento</p>
     <h2 data-i="dl_t">O que entregamos em cada evento</h2>
-    <div class="grid4" id="dels"></div>
+    <div class="load" id="dels"></div>
   </div></div>
   <div class="band"><div class="wrap">
-    <div class="stats">
-      <div class="stat glass"><b data-n="35">35</b><span class="l1" data-i="s1">Eventos cobertos</span></div>
-      <div class="stat glass"><b data-n="900">900</b><span class="l1" data-i="s2">Atletas filmados</span></div>
-      <div class="stat glass"><b data-n="140">140</b><span class="l1" data-i="s3">Horas ao vivo</span></div>
-      <div class="stat glass"><b data-n="4">4</b><span class="l1" data-i="s4">Modalidades</span></div>
+    <p class="kick" data-i="sc_k">Placar da temporada</p>
+    <div class="score">
+      <div class="hud"><b data-n="35">35</b><span class="l1" data-i="s1">Eventos cobertos</span></div>
+      <div class="hud"><b data-n="900">900</b><span class="l1" data-i="s2">Atletas filmados</span></div>
+      <div class="hud"><b data-n="140">140</b><span class="l1" data-i="s3">Horas ao vivo</span></div>
+      <div class="hud"><b data-n="4">4</b><span class="l1" data-i="s4">Modalidades</span></div>
     </div>
     <p class="note" data-i="st_n"></p>
   </div></div>
-  <div class="band"><div class="wrap"><div class="cta-band glass"><h2 data-i="cb_t">Seu evento merece transmissão de verdade.</h2><a href="#contato" class="btn mag" data-i="cta">Cobrir meu evento</a></div></div></div>
+  <div class="band"><div class="wrap"><div class="start hud"><div><p class="ps" data-i="ps">▶ Pressione start</p><h2 data-i="cb_t">Seu evento merece transmissão de verdade.</h2></div><a href="#contato" class="btn mag" data-i="cta">Cobrir meu evento</a></div></div></div>
 </section>
 
 <section class="page" data-page="eventos">
   <div class="band"><div class="wrap">
-    <p class="kick" data-i="n2">Eventos</p>
+    <p class="kick" data-i="ag_k">Próximas partidas</p>
     <h2 data-i="ag_t">Próximos eventos</h2>
     <div class="agenda" id="agenda"></div>
     <p class="note" data-i="ag_n"></p>
   </div></div>
   <div class="band"><div class="wrap">
+    <p class="kick" data-i="dl_k">Loadout do evento</p>
     <h2 data-i="org_t">Para organizadores</h2>
     <p class="lead" data-i="org_d"></p>
-    <div class="grid4" id="dels2"></div>
+    <div class="load" id="dels2"></div>
     <div class="ctas"><a href="#contato" class="btn mag" data-pick="s_chips:0" data-i="cta">Cobrir meu evento</a></div>
   </div></div>
 </section>
 
 <section class="page" data-page="portfolio">
   <div class="band"><div class="wrap">
-    <p class="kick" data-i="n3">Portfólio</p>
+    <p class="kick" data-i="n3">Replays</p>
     <h2 data-i="pf_t">Rounds que viraram história.</h2>
+    <p class="lead" data-i="pf_d"></p>
     <div class="filters chips" id="s_filt" data-single data-chips="filters"></div>
-    <div class="pgrid" id="pgrid"></div>
+    <div id="pring"></div>
     <p class="note" data-i="sample"></p>
   </div></div>
 </section>
 
 <section class="page" data-page="sobre">
   <div class="band"><div class="wrap">
-    <p class="kick" data-i="n4">Sobre</p>
+    <p class="kick" data-i="lv_k">Fases desbloqueadas</p>
     <h2 data-i="ab_t"></h2>
-    <div class="tl" id="tl"></div>
+    <div class="lv" id="tl"></div>
   </div></div>
   <div class="band"><div class="wrap">
     <h2 data-i="eq_t">Quem está atrás das câmeras</h2>
@@ -150,10 +244,10 @@
       <h2 data-i="ct_t">Vamos transmitir o seu evento?</h2>
       <p class="lead" data-i="ct_d"></p>
       <p class="direct-t" data-i="direct">Prefere falar direto?</p>
-      <div class="direct"><a class="btn sm mag" href="https://wa.me/5598981603956" data-i="wa">WhatsApp comercial</a><a class="btn sm ghost" href="https://www.instagram.com/sondaesports/" target="_blank" rel="noopener">@sondaesports</a></div>
+      <div data-social="esp"></div>
       <p class="note">WhatsApp: +55 98 98160-3956</p>
     </div>
-    <form class="mform glass" novalidate>
+    <form class="mform hud" novalidate>
       <div class="bar"><i></i></div>
       <div class="step" data-s="0"><label for="s_name" data-i="q1">Como podemos te chamar?</label><input id="s_name" autocomplete="name" required><div class="fnav"><span></span><button type="button" class="btn nx" data-i="next">Continuar</button></div></div>
       <div class="step" data-s="1"><p class="q" style="margin:0" data-i="q2">Que tipo de evento?</p><div class="chips" id="s_chips" data-chips="chips"></div><div class="fnav"><button type="button" class="btn ghost bk" data-i="back">Voltar</button><button type="button" class="btn nx" data-i="next">Continuar</button></div></div>
@@ -169,58 +263,75 @@
 <script>
 {
 const {$,$$}=S53;
-const ART=["radial-gradient(circle at 30% 20%,#B9925B,transparent 45%),linear-gradient(150deg,#1a0a0b,#05080c)","conic-gradient(from 90deg at 60% 40%,#05080c,#441A1B,#e5484d,#05080c)","radial-gradient(circle at 70% 70%,#E6C99A,transparent 45%),linear-gradient(200deg,#0b0f14,#000)","repeating-linear-gradient(135deg,#0b0f14 0 14px,#141a22 14px 28px),radial-gradient(circle at 50% 30%,#e5484d,transparent 60%)","linear-gradient(20deg,#05080c,#B9925B)","radial-gradient(circle at 80% 10%,#fff,transparent 25%),linear-gradient(160deg,#441A1B,#05080c 60%)"];
-const PJ=[[1,0],[2,1],[2,2],[3,3],[1,4],[2,5]];
-const ICON=["FF","BJJ","MT","TKD"];
+/* YouTube: fill in the channel id (UC...) and, optionally, a video id. With a channel, "Ao vivo" plays whatever is live;
+   "Último vídeo" plays the video id given here. Left empty, the prototype shows the simulated broadcast. */
+const YT={channel:"",video:""};
+const ART=["radial-gradient(circle at 30% 20%,#B9925B,transparent 45%),linear-gradient(150deg,#1a0a0b,#05080c)","conic-gradient(from 90deg at 60% 40%,#05080c,#441A1B,#e5484d,#05080c)","radial-gradient(circle at 70% 70%,#E6C99A,transparent 45%),linear-gradient(200deg,#0b0f14,#000)","repeating-linear-gradient(135deg,#0b0f14 0 14px,#141a22 14px 28px),radial-gradient(circle at 50% 30%,#e5484d,transparent 60%)","linear-gradient(20deg,#05080c,#B9925B)","radial-gradient(circle at 80% 10%,#fff,transparent 25%),linear-gradient(160deg,#441A1B,#05080c 60%)","radial-gradient(circle at 50% 60%,#3b82f6,transparent 45%),#05080c","linear-gradient(120deg,#e5484d,#05080c 70%)"];
+const PJ=[[1,0],[2,1],[2,2],[3,3],[1,4],[2,5],[2,6],[3,7]];
+const KIND=["v","v","v","f","v","v","v","f"];
+const ICON=["FF","BJJ","MT","TKD"],STAT=[[90,70,80],[70,80,85],[95,85,80],[85,75,95]],GLY=["◎","●","★","▮"];
 const dict={
-pt:{n1:"Início",n2:"Eventos",n3:"Portfólio",n4:"Sobre",n5:"Contato",cta:"Cobrir meu evento",h1:"Cada round, ao vivo.",h1_d:"Nascemos nos campeonatos de Free Fire. Hoje filmamos, transmitimos e editamos lutas de jiu-jitsu, muay thai e taekwondo.",b1:"Ver eventos",b2:"Ver coberturas",watching:"assistindo",blue:"Canto azul",red:"Canto vermelho",cams:"4 câmeras",marq:["Free Fire","Jiu-jitsu","Muay thai","Taekwondo","Ao vivo","Highlights"],
-md_t:"Do controle ao tatame.",mods:[["Free Fire","Campeonatos com narração, placar e transmissão."],["Jiu-jitsu","Cobertura de lutas no tatame, ângulo a ângulo."],["Muay thai","Ringue filmado de vários lados, round a round."],["Taekwondo","Chutes em câmera lenta e replays na hora."]],
-dl_t:"O que entregamos em cada evento",dels:[["Captação","Várias câmeras e áudio direto do evento."],["Ao vivo","Transmissão com placar e narração."],["Highlights","Melhores momentos editados no mesmo dia."],["Redes","Cortes verticais prontos para postar."]],
-s1:"Eventos cobertos",s2:"Atletas filmados",s3:"Horas ao vivo",s4:"Modalidades",st_n:"Números de exemplo, a confirmar com os sócios.",cb_t:"Seu evento merece transmissão de verdade.",
-ag_t:"Próximos eventos",ag_n:"Agenda de exemplo. As datas reais virão da planilha do Drive.",tba:"A confirmar",soon2:"Em breve",
-agenda:[["Copa de Free Fire","Free Fire","Inscrições em breve"],["Noite de muay thai","Muay thai","Cobertura ao vivo"],["Open de jiu-jitsu","Jiu-jitsu","Cobertura ao vivo"],["Festival de taekwondo","Taekwondo","Highlights"]],
+pt:{n1:"Início",n2:"Eventos",n3:"Replays",n4:"Sobre",n5:"Contato",cta:"Cobrir meu evento",p1:"Player 1 · pronto",h1:"Cada round, ao vivo.",h1_d:"Nascemos nos campeonatos de Free Fire. Hoje filmamos, transmitimos e editamos lutas de jiu-jitsu, muay thai e taekwondo.",b1:"Ver eventos",b2:"Ver replays",lv_n:"Próximo nível: o seu evento",watching:"assistindo",blue:"Canto azul",red:"Canto vermelho",cams:"4 câmeras",src_live:"Ao vivo",src_last:"Último vídeo",yt_t:"Último vídeo do canal",yt_d:"Quando o canal do YouTube estiver conectado, aqui passa o vídeo mais recente.",yt_n:"Pronto para o YouTube: conectando o canal, aqui passa o ao vivo; sem live, o último vídeo.",combos:["COMBO x3","CHUTE ALTO","QUEDA!","HEADSHOT","FINALIZAÇÃO"],marq:["Free Fire","Jiu-jitsu","Muay thai","Taekwondo","Ao vivo","Highlights"],
+md_k:"Selecione a modalidade",md_t:"Do controle ao tatame.",mods:[["Free Fire","Campeonatos com narração, placar e transmissão."],["Jiu-jitsu","Cobertura de lutas no tatame, ângulo a ângulo."],["Muay thai","Ringue filmado de vários lados, round a round."],["Taekwondo","Chutes em câmera lenta e replays na hora."]],stl:["Ação","Câmeras","Replays"],pick:"P1",
+dl_k:"Loadout do evento",dl_t:"O que entregamos em cada evento",dels:[["Captação","Várias câmeras e áudio direto do evento.","Essencial"],["Ao vivo","Transmissão com placar e narração.","Ao vivo"],["Highlights","Melhores momentos editados no mesmo dia.","Mesmo dia"],["Redes","Cortes verticais prontos para postar.","Vertical"]],
+sc_k:"Placar da temporada",s1:"Eventos cobertos",s2:"Atletas filmados",s3:"Horas ao vivo",s4:"Modalidades",st_n:"Números de exemplo, a confirmar com os sócios.",ps:"▶ Pressione start",cb_t:"Seu evento merece transmissão de verdade.",
+ag_k:"Próximas partidas",ag_t:"Próximos eventos",ag_n:"Agenda de exemplo. As datas reais virão da planilha do Drive.",tba:"A confirmar",stage:"Fase",
+agenda:[["Copa de Free Fire","Free Fire","Inscrições em breve",0],["Noite de muay thai","Muay thai","Cobertura ao vivo",2],["Open de jiu-jitsu","Jiu-jitsu","Cobertura ao vivo",1],["Festival de taekwondo","Taekwondo","Highlights",3]],
 org_t:"Para organizadores",org_d:"Você cuida do evento. A gente cuida de tudo o que vai para a tela: câmeras, transmissão, edição e redes.",
-pf_t:"Rounds que viraram história.",filters:["Todos","Free Fire","Lutas","Bastidores"],ptitles:["Final da copa","Cinturão de muay thai","Open de jiu-jitsu","Bastidores da pesagem","Squad campeão","Festival de taekwondo"],
-ab_t:"Do Free Fire ao tatame.",tl:[["Free Fire","Os primeiros campeonatos, com narração e transmissão."],["Lutas","Levamos a mesma energia para as artes marciais."],["Hoje","Jiu-jitsu, muay thai e taekwondo, ao vivo."]],eq_t:"Quem está atrás das câmeras",
-ct_t:"Vamos transmitir o seu evento?",ct_d:"Três perguntas rápidas. Respondemos com uma proposta para o seu evento.",q2:"Que tipo de evento?",chips:["Cobertura de luta","Campeonato de Free Fire","Transmissão ao vivo","Highlights para redes","Patrocínio"]},
-en:{n1:"Home",n2:"Events",n3:"Portfolio",n4:"About",n5:"Contact",cta:"Cover my event",h1:"Every round, live.",h1_d:"We were born in Free Fire tournaments. Today we film, stream and edit jiu-jitsu, muay thai and taekwondo fights.",b1:"See events",b2:"See coverage",watching:"watching",blue:"Blue corner",red:"Red corner",cams:"4 cameras",marq:["Free Fire","Jiu-jitsu","Muay thai","Taekwondo","Live","Highlights"],
-md_t:"From controller to mat.",mods:[["Free Fire","Tournaments with commentary, scoreboard and streaming."],["Jiu-jitsu","Mat fights covered angle by angle."],["Muay thai","The ring filmed from every side, round by round."],["Taekwondo","Slow-motion kicks and instant replays."]],
-dl_t:"What we deliver at every event",dels:[["Capture","Multiple cameras and direct event audio."],["Live","Streaming with scoreboard and commentary."],["Highlights","Best moments edited the same day."],["Social","Vertical cuts ready to post."]],
-s1:"Events covered",s2:"Athletes filmed",s3:"Hours live",s4:"Sports",st_n:"Sample figures, to be confirmed by the partners.",cb_t:"Your event deserves a real broadcast.",
-ag_t:"Upcoming events",ag_n:"Sample schedule. Real dates will come from the Drive sheet.",tba:"To be confirmed",soon2:"Soon",
-agenda:[["Free Fire Cup","Free Fire","Sign-ups soon"],["Muay thai night","Muay thai","Live coverage"],["Jiu-jitsu Open","Jiu-jitsu","Live coverage"],["Taekwondo festival","Taekwondo","Highlights"]],
+pf_t:"Rounds que viraram história.",pf_d:"A cada 3 segundos, um novo replay entra na arena. Passe o mouse para pausar e clique para assistir.",filters:["Todos","Free Fire","Lutas","Bastidores"],ptitles:["Final da copa","Cinturão de muay thai","Open de jiu-jitsu","Bastidores da pesagem","Squad campeão","Festival de taekwondo","Nocaute da noite","Aquecimento no vestiário"],
+lv_k:"Fases desbloqueadas",ab_t:"Do Free Fire ao tatame.",tl:[["Free Fire","Os primeiros campeonatos, com narração e transmissão."],["Lutas","Levamos a mesma energia para as artes marciais."],["Hoje","Jiu-jitsu, muay thai e taekwondo, ao vivo."]],done:"Concluída",now:"Em jogo",eq_t:"Quem está atrás das câmeras",
+ct_t:"Vamos transmitir o seu evento?",ct_d:"Três perguntas rápidas. Respondemos com uma proposta para o seu evento.",q2:"Que tipo de evento?",chips:["Cobertura de luta","Campeonato de Free Fire","Transmissão ao vivo","Highlights para redes","Patrocínio"],pages:{inicio:"Início",eventos:"Eventos",portfolio:"Replays",sobre:"Sobre",contato:"Contato"}},
+en:{n1:"Home",n2:"Events",n3:"Replays",n4:"About",n5:"Contact",cta:"Cover my event",p1:"Player 1 · ready",h1:"Every round, live.",h1_d:"We were born in Free Fire tournaments. Today we film, stream and edit jiu-jitsu, muay thai and taekwondo fights.",b1:"See events",b2:"See replays",lv_n:"Next level: your event",watching:"watching",blue:"Blue corner",red:"Red corner",cams:"4 cameras",src_live:"Live",src_last:"Latest video",yt_t:"Latest channel video",yt_d:"Once the YouTube channel is connected, the newest video plays here.",yt_n:"YouTube-ready: connect the channel and the live stream plays here; with no live, the latest video.",combos:["COMBO x3","HIGH KICK","TAKEDOWN!","HEADSHOT","SUBMISSION"],marq:["Free Fire","Jiu-jitsu","Muay thai","Taekwondo","Live","Highlights"],
+md_k:"Select your sport",md_t:"From controller to mat.",mods:[["Free Fire","Tournaments with commentary, scoreboard and streaming."],["Jiu-jitsu","Mat fights covered angle by angle."],["Muay thai","The ring filmed from every side, round by round."],["Taekwondo","Slow-motion kicks and instant replays."]],stl:["Action","Cameras","Replays"],pick:"P1",
+dl_k:"Event loadout",dl_t:"What we deliver at every event",dels:[["Capture","Multiple cameras and direct event audio.","Essential"],["Live","Streaming with scoreboard and commentary.","Live"],["Highlights","Best moments edited the same day.","Same day"],["Social","Vertical cuts ready to post.","Vertical"]],
+sc_k:"Season scoreboard",s1:"Events covered",s2:"Athletes filmed",s3:"Hours live",s4:"Sports",st_n:"Sample figures, to be confirmed by the partners.",ps:"▶ Press start",cb_t:"Your event deserves a real broadcast.",
+ag_k:"Upcoming matches",ag_t:"Upcoming events",ag_n:"Sample schedule. Real dates will come from the Drive sheet.",tba:"To be confirmed",stage:"Stage",
+agenda:[["Free Fire Cup","Free Fire","Sign-ups soon",0],["Muay thai night","Muay thai","Live coverage",2],["Jiu-jitsu Open","Jiu-jitsu","Live coverage",1],["Taekwondo festival","Taekwondo","Highlights",3]],
 org_t:"For organisers",org_d:"You run the event. We handle everything that goes on screen: cameras, streaming, editing and social.",
-pf_t:"Rounds that made history.",filters:["All","Free Fire","Fights","Backstage"],ptitles:["Cup final","Muay thai title","Jiu-jitsu Open","Weigh-in backstage","Champion squad","Taekwondo festival"],
-ab_t:"From Free Fire to the mat.",tl:[["Free Fire","The first tournaments, with commentary and streaming."],["Fights","We took the same energy to martial arts."],["Today","Jiu-jitsu, muay thai and taekwondo, live."]],eq_t:"Who is behind the cameras",
-ct_t:"Shall we broadcast your event?",ct_d:"Three quick questions. We reply with a proposal for your event.",q2:"What kind of event?",chips:["Fight coverage","Free Fire tournament","Live streaming","Social highlights","Sponsorship"]},
-es:{n1:"Inicio",n2:"Eventos",n3:"Portafolio",n4:"Nosotros",n5:"Contacto",cta:"Cubrir mi evento",h1:"Cada round, en vivo.",h1_d:"Nacimos en los torneos de Free Fire. Hoy filmamos, transmitimos y editamos luchas de jiu-jitsu, muay thai y taekwondo.",b1:"Ver eventos",b2:"Ver coberturas",watching:"mirando",blue:"Esquina azul",red:"Esquina roja",cams:"4 cámaras",marq:["Free Fire","Jiu-jitsu","Muay thai","Taekwondo","En vivo","Highlights"],
-md_t:"Del control al tatami.",mods:[["Free Fire","Torneos con narración, marcador y transmisión."],["Jiu-jitsu","Luchas en el tatami, ángulo por ángulo."],["Muay thai","El ring filmado desde todos lados, round a round."],["Taekwondo","Patadas en cámara lenta y repeticiones al instante."]],
-dl_t:"Lo que entregamos en cada evento",dels:[["Captación","Varias cámaras y audio directo del evento."],["En vivo","Transmisión con marcador y narración."],["Highlights","Mejores momentos editados el mismo día."],["Redes","Cortes verticales listos para publicar."]],
-s1:"Eventos cubiertos",s2:"Atletas filmados",s3:"Horas en vivo",s4:"Modalidades",st_n:"Cifras de ejemplo, por confirmar con los socios.",cb_t:"Tu evento merece una transmisión de verdad.",
-ag_t:"Próximos eventos",ag_n:"Agenda de ejemplo. Las fechas reales vendrán de la planilla de Drive.",tba:"Por confirmar",soon2:"Pronto",
-agenda:[["Copa de Free Fire","Free Fire","Inscripciones pronto"],["Noche de muay thai","Muay thai","Cobertura en vivo"],["Open de jiu-jitsu","Jiu-jitsu","Cobertura en vivo"],["Festival de taekwondo","Taekwondo","Highlights"]],
+pf_t:"Rounds that made history.",pf_d:"Every 3 seconds a new replay enters the arena. Hover to pause and click to watch.",filters:["All","Free Fire","Fights","Backstage"],ptitles:["Cup final","Muay thai title","Jiu-jitsu Open","Weigh-in backstage","Champion squad","Taekwondo festival","Knockout of the night","Locker-room warm-up"],
+lv_k:"Levels unlocked",ab_t:"From Free Fire to the mat.",tl:[["Free Fire","The first tournaments, with commentary and streaming."],["Fights","We took the same energy to martial arts."],["Today","Jiu-jitsu, muay thai and taekwondo, live."]],done:"Completed",now:"In play",eq_t:"Who is behind the cameras",
+ct_t:"Shall we broadcast your event?",ct_d:"Three quick questions. We reply with a proposal for your event.",q2:"What kind of event?",chips:["Fight coverage","Free Fire tournament","Live streaming","Social highlights","Sponsorship"],pages:{inicio:"Home",eventos:"Events",portfolio:"Replays",sobre:"About",contato:"Contact"}},
+es:{n1:"Inicio",n2:"Eventos",n3:"Replays",n4:"Nosotros",n5:"Contacto",cta:"Cubrir mi evento",p1:"Player 1 · listo",h1:"Cada round, en vivo.",h1_d:"Nacimos en los torneos de Free Fire. Hoy filmamos, transmitimos y editamos luchas de jiu-jitsu, muay thai y taekwondo.",b1:"Ver eventos",b2:"Ver replays",lv_n:"Siguiente nivel: tu evento",watching:"mirando",blue:"Esquina azul",red:"Esquina roja",cams:"4 cámaras",src_live:"En vivo",src_last:"Último video",yt_t:"Último video del canal",yt_d:"Cuando el canal de YouTube esté conectado, aquí se verá el video más reciente.",yt_n:"Listo para YouTube: al conectar el canal, aquí se ve el directo; sin directo, el último video.",combos:["COMBO x3","PATADA ALTA","¡DERRIBO!","HEADSHOT","SUMISIÓN"],marq:["Free Fire","Jiu-jitsu","Muay thai","Taekwondo","En vivo","Highlights"],
+md_k:"Elige la modalidad",md_t:"Del control al tatami.",mods:[["Free Fire","Torneos con narración, marcador y transmisión."],["Jiu-jitsu","Luchas en el tatami, ángulo por ángulo."],["Muay thai","El ring filmado desde todos lados, round a round."],["Taekwondo","Patadas en cámara lenta y repeticiones al instante."]],stl:["Acción","Cámaras","Replays"],pick:"P1",
+dl_k:"Loadout del evento",dl_t:"Lo que entregamos en cada evento",dels:[["Captación","Varias cámaras y audio directo del evento.","Esencial"],["En vivo","Transmisión con marcador y narración.","En vivo"],["Highlights","Mejores momentos editados el mismo día.","Mismo día"],["Redes","Cortes verticales listos para publicar.","Vertical"]],
+sc_k:"Marcador de la temporada",s1:"Eventos cubiertos",s2:"Atletas filmados",s3:"Horas en vivo",s4:"Modalidades",st_n:"Cifras de ejemplo, por confirmar con los socios.",ps:"▶ Presiona start",cb_t:"Tu evento merece una transmisión de verdad.",
+ag_k:"Próximas partidas",ag_t:"Próximos eventos",ag_n:"Agenda de ejemplo. Las fechas reales vendrán de la planilla de Drive.",tba:"Por confirmar",stage:"Fase",
+agenda:[["Copa de Free Fire","Free Fire","Inscripciones pronto",0],["Noche de muay thai","Muay thai","Cobertura en vivo",2],["Open de jiu-jitsu","Jiu-jitsu","Cobertura en vivo",1],["Festival de taekwondo","Taekwondo","Highlights",3]],
 org_t:"Para organizadores",org_d:"Tú organizas el evento. Nosotros nos ocupamos de todo lo que va a la pantalla: cámaras, transmisión, edición y redes.",
-pf_t:"Rounds que hicieron historia.",filters:["Todos","Free Fire","Luchas","Detrás de escena"],ptitles:["Final de la copa","Cinturón de muay thai","Open de jiu-jitsu","Detrás del pesaje","Squad campeón","Festival de taekwondo"],
-ab_t:"Del Free Fire al tatami.",tl:[["Free Fire","Los primeros torneos, con narración y transmisión."],["Luchas","Llevamos la misma energía a las artes marciales."],["Hoy","Jiu-jitsu, muay thai y taekwondo, en vivo."]],eq_t:"Quién está detrás de las cámaras",
-ct_t:"¿Transmitimos tu evento?",ct_d:"Tres preguntas rápidas. Respondemos con una propuesta para tu evento.",q2:"¿Qué tipo de evento?",chips:["Cobertura de lucha","Torneo de Free Fire","Transmisión en vivo","Highlights para redes","Patrocinio"]}};
+pf_t:"Rounds que hicieron historia.",pf_d:"Cada 3 segundos un nuevo replay entra a la arena. Pasa el mouse para pausar y haz clic para verlo.",filters:["Todos","Free Fire","Luchas","Detrás de escena"],ptitles:["Final de la copa","Cinturón de muay thai","Open de jiu-jitsu","Detrás del pesaje","Squad campeón","Festival de taekwondo","Nocaut de la noche","Calentamiento en el vestuario"],
+lv_k:"Fases desbloqueadas",ab_t:"Del Free Fire al tatami.",tl:[["Free Fire","Los primeros torneos, con narración y transmisión."],["Luchas","Llevamos la misma energía a las artes marciales."],["Hoy","Jiu-jitsu, muay thai y taekwondo, en vivo."]],done:"Completada",now:"En juego",eq_t:"Quién está detrás de las cámaras",
+ct_t:"¿Transmitimos tu evento?",ct_d:"Tres preguntas rápidas. Respondemos con una propuesta para tu evento.",q2:"¿Qué tipo de evento?",chips:["Cobertura de lucha","Torneo de Free Fire","Transmisión en vivo","Highlights para redes","Patrocinio"],pages:{inicio:"Inicio",eventos:"Eventos",portfolio:"Replays",sobre:"Nosotros",contato:"Contacto"}}};
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
-let modName="Muay thai";
-function filt(){const box=$("#s_filt"),p=box.querySelector("[aria-pressed=true]"),k=p?[...box.children].indexOf(p):0;$$("#pgrid .proj").forEach(x=>x.hidden=k>0&&+x.dataset.cat!==k)}
-const dl=(d,box)=>$(box).replaceChildren(...d.dels.map(([h,p],i)=>{const c=el("article","mod glass");c.append(el("div","ic","0"+(i+1)),el("h3","l1",h),el("p","l2",p));return c}));
+let modI=2,D0,RING,src="live";
+function filt(reset){const box=$("#s_filt"),p=box.querySelector("[aria-pressed=true]"),k=p?[...box.children].indexOf(p):0;RING($("#pring"),PJ.map((x,i)=>i).filter(i=>!k||PJ[i][0]===k).map(i=>({art:ART[i],cat:D0.filters[PJ[i][0]],title:D0.ptitles[PJ[i][1]],kind:KIND[i]})),reset)}
+const loadout=(d,box)=>$(box).replaceChildren(...d.dels.map(([h,p,r],i)=>{const c=el("article","slot hud r"+i);c.append(el("div","gl",GLY[i]),el("span","rar",r),el("h3","l1",h),el("p","l2",p));return c}));
+function pickMod(i){modI=i;$("#modlbl").textContent=D0.mods[i][0];$$("#mods .fighter").forEach((m,k)=>m.classList.toggle("on",k===i))}
+/* YouTube slot: real embed when ids are set (works on the published site), otherwise the simulated broadcast */
+function setSrc(s){src=s;$$(".src button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.src===s));const yt=$("#yt");yt.querySelector("iframe")?.remove();
+ const id=s==="live"?YT.channel:YT.video;
+ if(id){const f=document.createElement("iframe");f.src=s==="live"?"https://www.youtube-nocookie.com/embed/live_stream?channel="+encodeURIComponent(id)+"&autoplay=1&mute=1":"https://www.youtube-nocookie.com/embed/"+encodeURIComponent(id);f.allow="autoplay; encrypted-media; picture-in-picture";f.allowFullscreen=true;f.title="YouTube";yt.append(f);yt.hidden=false}
+ else yt.hidden=s==="live";$("#screen").classList.toggle("yton",!yt.hidden)}
+$$(".src button").forEach(b=>b.addEventListener("click",()=>setSrc(b.dataset.src)));
 S53.start({id:"esp",dict,tone:41.2,sky:[[0,[5,8,12]],[.5,[28,9,11]],[1,[5,8,12]]],stars:[255,225,215],
- build(d){
+ build(d,L,{ring}){D0=d;RING=ring;
   $("#gh").setAttribute("data-text",d.h1);
-  $("#mods").replaceChildren(...d.mods.map(([h,p],i)=>{const c=el("article","mod glass tilt"+(h===modName?" on":""));c.append(el("div","ic",ICON[i]),el("h3","l1",h),el("p","l2",p));c.addEventListener("pointerenter",()=>{modName=h;$("#modlbl").textContent=h;$$("#mods .mod").forEach(m=>m.classList.toggle("on",m===c))});return c}));
-  $("#modlbl").textContent=modName;
-  dl(d,"#dels");dl(d,"#dels2");
-  $("#agenda").replaceChildren(...d.agenda.map(([n,m,s])=>{const r=el("article","ev glass");r.append(el("span","dt",d.tba),el("h3","l1",n),el("span","st",m),el("span","tag",s));return r}));
-  $("#pgrid").replaceChildren(...PJ.map(([cat,ti],i)=>{const a=el("article","proj");a.dataset.play="";a.dataset.cat=cat;a.style.setProperty("--art",ART[i]);a.append(el("div","art"),el("div","sym"));const c=el("div","cap glass");c.append(el("small","l1",d.filters[cat]),el("h3","l1",d.ptitles[ti]));a.append(c);return a}));
-  $("#tl").replaceChildren(...d.tl.map(([h,p],i)=>{const x=el("div");x.append(el("b",null,"0"+(i+1)),el("h3","l1",h),el("p","l2",p));return x}));
-  if(!$("#s_filt [aria-pressed=true]"))$("#s_filt button")?.click();filt();
+  $("#mods").replaceChildren(...d.mods.map(([h,p],i)=>{const c=el("article","fighter hud");c.tabIndex=0;c.append(el("span","tag",d.pick),el("div","ic",ICON[i]),el("h3","l1",h),el("p","l2",p));const st=el("div","stt");STAT[i].forEach((v,k)=>{const r=el("div");r.append(el("span","l1",d.stl[k]));const bar=el("i"),b=el("b");b.style.width=v+"%";bar.append(b);r.append(bar);st.append(r)});c.append(st);
+   c.addEventListener("pointerenter",()=>pickMod(i));c.addEventListener("focus",()=>pickMod(i));c.addEventListener("click",()=>{pickMod(i);document.getElementById("screen").scrollIntoView({behavior:"smooth",block:"center"})});return c}));
+  pickMod(modI);
+  loadout(d,"#dels");loadout(d,"#dels2");
+  $("#agenda").replaceChildren(...d.agenda.map(([n,m,s,ic],i)=>{const r=el("article","match hud");r.append(el("span","stg",d.stage+" 0"+(i+1)),el("span","ic",ICON[ic]),el("h3","l1",n),el("span","st",d.tba),el("span","tag",s));return r}));
+  $("#tl").replaceChildren(...d.tl.map(([h,p],i)=>{const x=el("div","hud");x.append(el("b",null,"LV 0"+(i+1)),el("h3","l1",h),el("p","l2",p),el("span","ok",i<2?d.done:d.now));return x}));
+  if(!$("#s_filt [aria-pressed=true]"))$("#s_filt button")?.click();filt(false);
  },
- onFrame({tt}){const c=$("#clock");if(!c)return;const total=180,t=Math.floor(tt*4)%(total*3),r=Math.floor(t/total)+1,left=total-(t%total);const s=`0${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`;if(c.textContent!==s){c.textContent=s;$("#round").textContent=`ROUND ${r}/3`;$("#viewers").textContent=(1204+Math.floor(tt*3)).toLocaleString("pt-BR")}}
+ onRoute(id){const s=$("#stage");if(!document.body.classList.contains("ready"))return;const k=["inicio","eventos","portfolio","sobre","contato"].indexOf(id);s.querySelector("small").textContent="STAGE 0"+(k+1);s.querySelector("span").textContent=D0.pages[id]||id;s.classList.remove("go");void s.offsetWidth;s.classList.add("go")},
+ onFrame({tt}){const c=$("#clock");if(!c)return;const total=180,t=Math.floor(tt*4)%(total*3),r=Math.floor(t/total)+1,left=total-(t%total),k=(t%total)/total;
+  const s=`0${Math.floor(left/60)}:${String(left%60).padStart(2,"0")}`;
+  if(c.textContent!==s){c.textContent=s;$("#round").textContent=`ROUND ${r}/3`;$("#viewers").textContent=(1204+Math.floor(tt*3)).toLocaleString("pt-BR");
+   $("#hpA").style.width=Math.max(8,100-k*55-9*Math.abs(Math.sin(t*.13)))+"%";$("#hpB").style.width=Math.max(8,100-k*68-8*Math.abs(Math.sin(t*.21+1)))+"%";
+   if(t%19===0&&!S53.RM){const cb=$("#combo");cb.textContent=D0.combos[(t/19|0)%D0.combos.length];cb.style.left=(t%38?60:12)+"%";cb.classList.remove("pop");void cb.offsetWidth;cb.classList.add("pop")}}}
 });
-$("#s_filt").addEventListener("pick",filt);
+$("#s_filt").addEventListener("pick",()=>filt(true));
+setSrc("live");
 }
 </script>
 </body></html>
