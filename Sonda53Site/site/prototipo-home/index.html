@@ -109,21 +109,69 @@ header{position:fixed;top:0;left:0;right:0;z-index:20;padding:calc(12px + env(sa
 footer{border-top:1px solid var(--edge);color:var(--soft);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
 footer .brand{width:96px;height:18px}
+/* XV-53 mission */
+.xv{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
+.kick{font:600 14px Inter;color:var(--ouro2);margin:0 0 10px}
+.xvh{font-size:clamp(80px,15vw,200px);font-weight:800;line-height:.9;max-width:none;background:linear-gradient(100deg,#fff 20%,var(--ouro2) 55%,var(--ouro));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:52ch;margin:22px 0 28px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.facts div{border-top:1px solid var(--edge);padding-top:12px}
+.facts dt{color:var(--soft);font-size:13px}
+.facts dd{margin:4px 0 0;font:700 clamp(18px,2vw,24px) Sora;color:#fff}
+.gauge{position:relative;height:min(72vh,580px);border-radius:28px;overflow:hidden}
+.gin{position:absolute;inset:84px 22px 22px 22px}
+.gfill{position:absolute;left:0;right:0;bottom:0;height:0;background:linear-gradient(to top,rgba(185,146,91,.05),rgba(185,146,91,.28));border-top:1px solid rgba(230,201,154,.5)}
+.layer{position:absolute;left:0;right:0;border-bottom:1px dashed rgba(255,255,255,.16);font-size:12px;color:var(--soft);padding:0 0 4px 2px}
+.layer.apo{border-bottom:1px solid var(--ouro2);color:var(--ouro2);font-weight:600}
+.gline{position:absolute;left:74%;bottom:0;width:2px;height:0;background:linear-gradient(to top,transparent,var(--ouro2));filter:blur(.5px)}
+.probe{position:absolute;left:74%;bottom:0;width:72px;aspect-ratio:418/305;translate:-50% 30%;rotate:-40deg;background:linear-gradient(120deg,#fff,var(--ouro2) 50%,var(--ouro));-webkit-mask:url(assets/foguete.png) center/contain no-repeat;mask:url(assets/foguete.png) center/contain no-repeat}
+.readout{position:absolute;top:20px;left:22px;font:600 15px Inter;color:var(--soft)}
+.readout b{font:800 44px/1 Sora;color:#fff;font-variant-numeric:tabular-nums;margin-right:4px}
+.readout small{display:block;font-size:12px}
+/* crew */
+.crew{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.crew.c2{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:14px}
+.mate{border-radius:22px;padding:18px;display:flex;flex-direction:column;gap:2px;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.mate:hover{transform:translateY(-6px)}
+.mate .ph{aspect-ratio:1;border-radius:16px;margin-bottom:14px;display:grid;place-items:center;font:800 clamp(30px,4vw,52px) Sora;color:rgba(255,255,255,.92);background:var(--art);filter:grayscale(.75);transition:filter .6s;aspect-ratio:16/11}
+.mate:hover .ph{filter:none}
+.c2 .ph{font-size:clamp(22px,2.6vw,32px);aspect-ratio:4/3}
+.mate h3{font-size:20px}
+.mate small{color:var(--ouro2);font-weight:600;font-size:13px;min-height:1.2em}
+.mate p{margin:6px 0 0;color:var(--soft);font-size:14px;line-height:1.4}
+.mate a{margin-top:10px;color:#fff;font-size:14px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--ouro)}
+.mate a:hover{color:var(--ouro2)}
+.c2 .mate{padding:14px}.c2 .mate h3{font-size:17px}
+/* direct contact + sound */
+.direct-t{font:700 18px Sora;margin:28px 0 12px}
+.direct{display:flex;flex-wrap:wrap;gap:10px}
+.snd{flex:none;display:inline-flex;align-items:flex-end;justify-content:center;gap:3px;width:40px;height:34px;padding:9px 0;border:1px solid var(--edge);border-radius:10px;background:none}
+.snd i{display:block;width:3px;height:25%;border-radius:2px;background:var(--ouro2)}
+.snd[aria-pressed=true] i{animation:eq 1s ease-in-out infinite}
+.snd i:nth-child(2){animation-delay:-.33s}.snd i:nth-child(3){animation-delay:-.66s}
+.snd[aria-pressed=false] i{height:18%;background:var(--soft);animation:none}
+@keyframes eq{0%,100%{height:25%}50%{height:100%}}
+footer .ig{display:flex;flex-wrap:wrap;gap:14px}
+footer .ig a{color:var(--soft);text-decoration:none}footer .ig a:hover{color:var(--ouro2)}
+#boot small{color:var(--soft);font:500 15px Inter}
 /* cursor */
 #cur{position:fixed;left:0;top:0;width:38px;height:38px;margin:-19px 0 0 -19px;border:1px solid rgba(230,201,154,.8);border-radius:50%;pointer-events:none;z-index:50;display:grid;place-items:center;font:600 11px Inter;color:var(--azul);transition:width .25s,height .25s,margin .25s,background .25s}
 #cur.big{width:76px;height:76px;margin:-38px 0 0 -38px;background:var(--ouro2)}
-#boot{position:fixed;inset:0;z-index:60;display:grid;place-items:center;background:var(--azul);transition:opacity .5s,visibility .5s;cursor:pointer}
+#boot{position:fixed;inset:0;z-index:60;display:grid;place-items:center;align-content:center;gap:6px;background:var(--azul);transition:opacity .5s,visibility .5s;cursor:pointer}
 #boot b{font:800 clamp(90px,20vw,220px) Sora;color:var(--ouro2)}
 #boot.off{opacity:0;visibility:hidden}
 @media (pointer:fine){body,a,button{cursor:none}}
 @media (pointer:coarse){#cur{display:none}}
 @media(max-width:900px){.fronts{grid-template-columns:minmax(0,1fr)}.card{min-height:240px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.contact{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.links{display:none;position:absolute;top:64px;right:0;left:0;flex-direction:column;padding:10px;border-radius:18px;background:rgba(0,20,34,.92)}.links.open{display:flex}.nav{position:relative}.menu{display:inline-flex;margin-left:auto}.nav>a.btn.sm{display:none}.hero{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto}.rocketbox{height:34vh;order:-1}.rocket{width:min(70vw,320px)}}
+@media(max-width:1060px){.links{display:none;position:absolute;top:64px;right:0;left:0;flex-direction:column;padding:10px;border-radius:18px;background:rgba(0,20,34,.92)}.links.open{display:flex}.nav{position:relative}.menu{display:inline-flex;margin-left:auto}}
+@media(max-width:900px){.xv{grid-template-columns:minmax(0,1fr)}.gauge{height:440px}.crew.c2{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.nav{gap:8px;padding-left:14px}.brand{width:92px}.lang button{padding:8px 6px}.snd{width:34px}.menu{padding:10px 12px}.crew{grid-template-columns:minmax(0,1fr)}.crew.c2{grid-template-columns:repeat(2,minmax(0,1fr))}.facts dd{font-size:16px}.crew:not(.c2) .ph{aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.hero h1 .w{opacity:1;transform:none}}
 </style>
 
 <div id="sky"></div><canvas id="stars"></canvas><div id="led"></div><div id="cur"></div>
-<div id="boot" aria-hidden="true"><b id="count">3</b></div>
+<div id="boot" aria-hidden="true"><b id="count">3</b><small data-i="boot">Toque para decolar · som ligado</small></div>
 
 <header><nav class="nav glass">
   <a href="#top" class="brand" aria-label="SONDA53"></a>
@@ -131,6 +179,7 @@ footer .brand{width:96px;height:18px}
     <a href="#sobre" data-i="nav_sobre">Sobre</a><a href="#frentes" data-i="nav_ass">Assessoria</a><a href="#frentes" data-i="nav_edu">Educação</a><a href="#frentes">E-sports</a><a href="#portfolio" data-i="nav_port">Portfólio</a><a href="#contato" data-i="nav_cont">Contato</a>
   </div>
   <div class="lang" role="group" aria-label="Idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button><button data-l="es" aria-pressed="false">ES</button></div>
+  <button class="snd" id="snd" aria-pressed="true" aria-label="Desligar som"><i></i><i></i><i></i></button>
   <button class="btn sm ghost menu" id="menu" data-i="menu">Menu</button>
   <a href="#contato" class="btn sm mag" data-i="cta_nav">Vamos conversar</a>
 </nav></header>
@@ -167,7 +216,27 @@ footer .brand{width:96px;height:18px}
   <p class="note" data-i="st_n">Os três primeiros números são exemplos, a confirmar com os sócios.</p>
 </div></section>
 
-<section class="band mani" id="sobre"><div class="wrap"><p id="mani"></p></div></section>
+<section class="band" id="sobre"><div class="wrap xv">
+  <div>
+    <p class="kick" data-i="xv_k">De onde vem o 53</p>
+    <h2 class="xvh">XV-53</h2>
+    <p class="lead" data-i="xv_d"></p>
+    <dl class="facts"><div><dt data-i="f1_l">Data</dt><dd>21.02.1990</dd></div><div><dt data-i="f2_l">Base</dt><dd data-i="f2_v">Alcântara, MA</dd></div><div><dt data-i="f3_l">Apogeu</dt><dd>101 km</dd></div></dl>
+  </div>
+  <div class="gauge glass" id="gauge" aria-hidden="true">
+    <div class="readout"><b id="alt">0</b>km<small data-i="alt_l">altitude</small></div>
+    <div class="gin"><div class="gfill" id="gfill"></div><div id="layers"></div><div class="gline" id="gline"></div><div class="probe" id="probe"></div></div>
+  </div>
+</div></section>
+
+<section class="band mani" id="manifesto"><div class="wrap"><p id="mani"></p></div></section>
+
+<section class="band" id="equipe"><div class="wrap">
+  <div class="phead"><h2 data-i="eq_t">A tripulação</h2><p class="note" style="font-size:17px;margin:0" data-i="eq_d">Quem pilota cada missão.</p></div>
+  <div class="crew" id="crew"></div>
+  <div class="crew c2" id="crew2"></div>
+  <p class="note" data-i="eq_n">Fotos da equipe em breve.</p>
+</div></section>
 
 <section class="band" id="portfolio"><div class="wrap">
   <div class="phead"><h2 data-i="pf_t">Missões recentes</h2><div class="arrows"><button class="glass" id="prev" aria-label="Anterior">←</button><button class="glass" id="next" aria-label="Próximo">→</button></div></div>
@@ -176,7 +245,15 @@ footer .brand{width:96px;height:18px}
 </div></section>
 
 <section class="band" id="contato"><div class="wrap contact">
-  <div><h2 data-i="ct_t">Pronto para decolar?</h2><p class="note" style="font-size:17px;max-width:40ch" data-i="ct_d">Três perguntas rápidas. Respondemos no seu idioma, de qualquer lugar do mundo.</p></div>
+  <div><h2 data-i="ct_t">Pronto para decolar?</h2><p class="note" style="font-size:17px;max-width:40ch" data-i="ct_d">Três perguntas rápidas. Respondemos no seu idioma, de qualquer lugar do mundo.</p>
+    <p class="direct-t" data-i="ct_direct">Prefere falar direto?</p>
+    <div class="direct">
+      <a class="btn sm mag" href="https://wa.me/5598981603956" data-i="wa">WhatsApp comercial</a>
+      <a class="btn sm ghost" href="https://www.instagram.com/sondaassessoria/" target="_blank" rel="noopener">@sondaassessoria</a>
+      <a class="btn sm ghost" href="https://www.instagram.com/sonda53edu/" target="_blank" rel="noopener">@sonda53edu</a>
+      <a class="btn sm ghost" href="https://www.instagram.com/sondaesports/" target="_blank" rel="noopener">@sondaesports</a>
+    </div>
+    <p class="note">WhatsApp: +55 98 98160-3956</p></div>
   <form class="form glass" id="form" novalidate>
     <div class="bar"><i id="bar"></i></div>
     <div class="step on" data-s="0"><label for="f_name" data-i="q1">Como podemos te chamar?</label><input id="f_name" autocomplete="name"><div class="fnav"><span></span><button type="button" class="btn nx" data-i="next">Continuar</button></div></div>
@@ -187,17 +264,19 @@ footer .brand{width:96px;height:18px}
 </div></section>
 </main>
 
-<footer class="band" style="padding-block:28px"><div class="wrap"><span class="brand"></span><span data-i="foot">© 2026 SONDA53 · Assessoria, Educação e E-sports · Protótipo de design</span></div></footer>
+<footer class="band" style="padding-block:28px"><div class="wrap"><span class="brand"></span><span data-i="foot">© 2026 SONDA53 · Assessoria, Educação e E-sports · Protótipo de design</span><span class="ig"><a href="https://www.instagram.com/sondaassessoria/" target="_blank" rel="noopener">@sondaassessoria</a><a href="https://www.instagram.com/sonda53edu/" target="_blank" rel="noopener">@sonda53edu</a><a href="https://www.instagram.com/sondaesports/" target="_blank" rel="noopener">@sondaesports</a></span></div></footer>
 
 <script>
 {
 const T={
-pt:{nav_sobre:"Sobre",nav_ass:"Assessoria",nav_edu:"Educação",nav_port:"Portfólio",nav_cont:"Contato",menu:"Menu",cta_nav:"Vamos conversar",h1:"Lançamos marcas para além da órbita.",sub:"Marketing, educação e e-sports numa só missão. A SONDA53 cria, treina e transmite para marcas que querem ir mais longe.",b1:"Iniciar missão",b2:"Ver portfólio",fr_t:"Três frentes, um mesmo foguete.",c1_t:"Assessoria",c1_d:"Sites, redes sociais, tráfego pago, design, rebranding e audiovisual.",c2_t:"Educação",c2_d:"Treinamos equipes e estruturamos o marketing dentro da sua empresa.",c3_d:"Campeonatos digitais e cobertura de lutas: jiu-jitsu, muay thai, taekwondo.",go:"Explorar →",st_t:"Telemetria da missão",s1:"Projetos entregues",s2:"Vídeos produzidos",s3:"Eventos cobertos",s4:"Idiomas no site",st_n:"Os três primeiros números são exemplos, a confirmar com os sócios.",mani:"Sonda é a nave que vai aonde ninguém foi. Explora, mede, transmite e volta com respostas. É assim que trabalhamos: com curiosidade, método e coragem para ir mais longe.",gold:["ninguém","respostas.","coragem"],pf_t:"Missões recentes",pf_n:"Projetos de exemplo. O portfólio real virá da pasta do Drive.",proj:[["Assessoria","Rebranding completo"],["Assessoria","Reels mensais"],["Educação","Treinamento de equipe"],["E-sports","Campeonato de Free Fire"],["E-sports","Cobertura de muay thai"],["Assessoria","Site institucional"]],marq:["Sites","Tráfego pago","Rebranding","Audiovisual","Treinamentos","E-sports","Lutas","Design"],ct_t:"Pronto para decolar?",ct_d:"Três perguntas rápidas. Respondemos no seu idioma, de qualquer lugar do mundo.",q1:"Como podemos te chamar?",q2:"Do que você precisa?",q3:"Seu melhor e-mail ou WhatsApp",chips:["Site","Redes sociais","Tráfego","Design","Rebranding","Treinamento","Evento"],next:"Continuar",back:"Voltar",send:"Lançar",done:"Missão recebida, {n}.",done_n:"Protótipo: nenhum dado foi enviado.",foot:"© 2026 SONDA53 · Assessoria, Educação e E-sports · Protótipo de design",play:"Ver"},
-en:{nav_sobre:"About",nav_ass:"Agency",nav_edu:"Education",nav_port:"Portfolio",nav_cont:"Contact",menu:"Menu",cta_nav:"Let's talk",h1:"We launch brands beyond orbit.",sub:"Marketing, education and e-sports in one mission. SONDA53 creates, trains and broadcasts for brands that want to go further.",b1:"Start a mission",b2:"See our work",fr_t:"Three fronts, one rocket.",c1_t:"Agency",c1_d:"Websites, social media, paid traffic, design, rebranding and video.",c2_t:"Education",c2_d:"We train teams and build the marketing department inside your company.",c3_d:"Digital tournaments and fight coverage: jiu-jitsu, muay thai, taekwondo.",go:"Explore →",st_t:"Mission telemetry",s1:"Projects delivered",s2:"Videos produced",s3:"Events covered",s4:"Site languages",st_n:"The first three figures are samples, to be confirmed by the partners.",mani:"A probe is the craft that goes where no one has gone. It explores, measures, transmits and comes back with answers. That is how we work: with curiosity, method and the nerve to go further.",gold:["no","answers.","nerve"],pf_t:"Recent missions",pf_n:"Sample projects. The real portfolio will come from the Drive folder.",proj:[["Agency","Full rebranding"],["Agency","Monthly reels"],["Education","Team training"],["E-sports","Free Fire tournament"],["E-sports","Muay thai coverage"],["Agency","Corporate website"]],marq:["Websites","Paid traffic","Rebranding","Video","Training","E-sports","Fights","Design"],ct_t:"Ready for liftoff?",ct_d:"Three quick questions. We reply in your language, from anywhere in the world.",q1:"What should we call you?",q2:"What do you need?",q3:"Your best email or WhatsApp",chips:["Website","Social media","Traffic","Design","Rebranding","Training","Event"],next:"Continue",back:"Back",send:"Launch",done:"Mission received, {n}.",done_n:"Prototype: no data was sent.",foot:"© 2026 SONDA53 · Agency, Education and E-sports · Design prototype",play:"View"},
-es:{nav_sobre:"Nosotros",nav_ass:"Agencia",nav_edu:"Educación",nav_port:"Portafolio",nav_cont:"Contacto",menu:"Menú",cta_nav:"Hablemos",h1:"Lanzamos marcas más allá de la órbita.",sub:"Marketing, educación y e-sports en una sola misión. SONDA53 crea, entrena y transmite para marcas que quieren ir más lejos.",b1:"Iniciar misión",b2:"Ver portafolio",fr_t:"Tres frentes, un mismo cohete.",c1_t:"Agencia",c1_d:"Sitios web, redes sociales, tráfico pago, diseño, rebranding y audiovisual.",c2_t:"Educación",c2_d:"Entrenamos equipos y estructuramos el marketing dentro de tu empresa.",c3_d:"Torneos digitales y cobertura de luchas: jiu-jitsu, muay thai, taekwondo.",go:"Explorar →",st_t:"Telemetría de la misión",s1:"Proyectos entregados",s2:"Videos producidos",s3:"Eventos cubiertos",s4:"Idiomas del sitio",st_n:"Las tres primeras cifras son ejemplos, por confirmar con los socios.",mani:"Una sonda es la nave que va adonde nadie ha ido. Explora, mide, transmite y vuelve con respuestas. Así trabajamos: con curiosidad, método y valor para ir más lejos.",gold:["nadie","respuestas.","valor"],pf_t:"Misiones recientes",pf_n:"Proyectos de ejemplo. El portafolio real vendrá de la carpeta de Drive.",proj:[["Agencia","Rebranding completo"],["Agencia","Reels mensuales"],["Educación","Entrenamiento de equipo"],["E-sports","Torneo de Free Fire"],["E-sports","Cobertura de muay thai"],["Agencia","Sitio institucional"]],marq:["Sitios web","Tráfico pago","Rebranding","Audiovisual","Entrenamientos","E-sports","Luchas","Diseño"],ct_t:"¿Listo para despegar?",ct_d:"Tres preguntas rápidas. Respondemos en tu idioma, desde cualquier lugar del mundo.",q1:"¿Cómo te llamamos?",q2:"¿Qué necesitas?",q3:"Tu mejor email o WhatsApp",chips:["Sitio web","Redes sociales","Tráfico","Diseño","Rebranding","Entrenamiento","Evento"],next:"Continuar",back:"Volver",send:"Lanzar",done:"Misión recibida, {n}.",done_n:"Prototipo: no se envió ningún dato.",foot:"© 2026 SONDA53 · Agencia, Educación y E-sports · Prototipo de diseño",play:"Ver"}};
+pt:{boot:"Toque para decolar · som ligado",snd_on:"Ligar som",snd_off:"Desligar som",xv_k:"De onde vem o 53",xv_d:"Em 21 de fevereiro de 1990, o foguete Sonda 2 XV-53 foi o primeiro a decolar do Centro de Lançamento de Alcântara, no Maranhão. Subiu cerca de 101 km para estudar a ionosfera. A SONDA53 nasceu ali do lado e carrega o número dele no nome: cada marca que atendemos é um novo lançamento.",f1_l:"Data",f2_l:"Base",f2_v:"Alcântara, MA",f3_l:"Apogeu",alt_l:"altitude do XV-53",layers:["Troposfera","Estratosfera","Mesosfera","Ionosfera"],apo:"Apogeu do XV-53 · 101 km",eq_t:"A tripulação",eq_d:"Quem pilota cada missão.",eq_n:"Fotos da equipe em breve.",roles:["Sócio idealizador · comercial, clientes e contratos","Sócia · operações, automação e IA, supervisão de social media","Sócio · financeiro, captações e organização interna","Social media","Videomaker","Editor de vídeo · podcasts","Videomaker","Social media · publicações"],ct_direct:"Prefere falar direto?",wa:"WhatsApp comercial",nav_sobre:"Sobre",nav_ass:"Assessoria",nav_edu:"Educação",nav_port:"Portfólio",nav_cont:"Contato",menu:"Menu",cta_nav:"Vamos conversar",h1:"Lançamos marcas para além da órbita.",sub:"Marketing, educação e e-sports numa só missão. A SONDA53 cria, treina e transmite para marcas que querem ir mais longe.",b1:"Iniciar missão",b2:"Ver portfólio",fr_t:"Três frentes, um mesmo foguete.",c1_t:"Assessoria",c1_d:"Sites, redes sociais, tráfego pago, design, rebranding e audiovisual.",c2_t:"Educação",c2_d:"Treinamos equipes e estruturamos o marketing dentro da sua empresa.",c3_d:"Campeonatos digitais e cobertura de lutas: jiu-jitsu, muay thai, taekwondo.",go:"Explorar →",st_t:"Telemetria da missão",s1:"Projetos entregues",s2:"Vídeos produzidos",s3:"Eventos cobertos",s4:"Idiomas no site",st_n:"Os três primeiros números são exemplos, a confirmar com os sócios.",mani:"Sonda é a nave que vai aonde ninguém foi. Explora, mede, transmite e volta com respostas. É assim que trabalhamos: com curiosidade, método e coragem para ir mais longe.",gold:["ninguém","respostas.","coragem"],pf_t:"Missões recentes",pf_n:"Projetos de exemplo. O portfólio real virá da pasta do Drive.",proj:[["Assessoria","Rebranding completo"],["Assessoria","Reels mensais"],["Educação","Treinamento de equipe"],["E-sports","Campeonato de Free Fire"],["E-sports","Cobertura de muay thai"],["Assessoria","Site institucional"]],marq:["Sites","Tráfego pago","Rebranding","Audiovisual","Treinamentos","E-sports","Lutas","Design"],ct_t:"Pronto para decolar?",ct_d:"Três perguntas rápidas. Respondemos no seu idioma, de qualquer lugar do mundo.",q1:"Como podemos te chamar?",q2:"Do que você precisa?",q3:"Seu melhor e-mail ou WhatsApp",chips:["Site","Redes sociais","Tráfego","Design","Rebranding","Treinamento","Evento"],next:"Continuar",back:"Voltar",send:"Lançar",done:"Missão recebida, {n}.",done_n:"Protótipo: nenhum dado foi enviado.",foot:"© 2026 SONDA53 · Assessoria, Educação e E-sports · Protótipo de design",play:"Ver"},
+en:{boot:"Tap to lift off · sound on",snd_on:"Turn sound on",snd_off:"Turn sound off",xv_k:"Where the 53 comes from",xv_d:"On 21 February 1990, the Sonda 2 XV-53 rocket became the first to lift off from the Alcântara Launch Center in Maranhão, Brazil. It climbed about 101 km to study the ionosphere. SONDA53 was born right next door and carries its number in its name: every brand we take on is a new launch.",f1_l:"Date",f2_l:"Base",f2_v:"Alcântara, Brazil",f3_l:"Apogee",alt_l:"XV-53 altitude",layers:["Troposphere","Stratosphere","Mesosphere","Ionosphere"],apo:"XV-53 apogee · 101 km",eq_t:"The crew",eq_d:"The people who fly every mission.",eq_n:"Team photos coming soon.",roles:["Founding partner · sales, clients and contracts","Partner · operations, automation and AI, social media lead","Partner · finance, shoots and internal operations","Social media","Videomaker","Video editor · podcasts","Videomaker","Social media · publishing"],ct_direct:"Rather talk directly?",wa:"Sales WhatsApp",nav_sobre:"About",nav_ass:"Agency",nav_edu:"Education",nav_port:"Portfolio",nav_cont:"Contact",menu:"Menu",cta_nav:"Let's talk",h1:"We launch brands beyond orbit.",sub:"Marketing, education and e-sports in one mission. SONDA53 creates, trains and broadcasts for brands that want to go further.",b1:"Start a mission",b2:"See our work",fr_t:"Three fronts, one rocket.",c1_t:"Agency",c1_d:"Websites, social media, paid traffic, design, rebranding and video.",c2_t:"Education",c2_d:"We train teams and build the marketing department inside your company.",c3_d:"Digital tournaments and fight coverage: jiu-jitsu, muay thai, taekwondo.",go:"Explore →",st_t:"Mission telemetry",s1:"Projects delivered",s2:"Videos produced",s3:"Events covered",s4:"Site languages",st_n:"The first three figures are samples, to be confirmed by the partners.",mani:"A probe is the craft that goes where no one has gone. It explores, measures, transmits and comes back with answers. That is how we work: with curiosity, method and the nerve to go further.",gold:["no","answers.","nerve"],pf_t:"Recent missions",pf_n:"Sample projects. The real portfolio will come from the Drive folder.",proj:[["Agency","Full rebranding"],["Agency","Monthly reels"],["Education","Team training"],["E-sports","Free Fire tournament"],["E-sports","Muay thai coverage"],["Agency","Corporate website"]],marq:["Websites","Paid traffic","Rebranding","Video","Training","E-sports","Fights","Design"],ct_t:"Ready for liftoff?",ct_d:"Three quick questions. We reply in your language, from anywhere in the world.",q1:"What should we call you?",q2:"What do you need?",q3:"Your best email or WhatsApp",chips:["Website","Social media","Traffic","Design","Rebranding","Training","Event"],next:"Continue",back:"Back",send:"Launch",done:"Mission received, {n}.",done_n:"Prototype: no data was sent.",foot:"© 2026 SONDA53 · Agency, Education and E-sports · Design prototype",play:"View"},
+es:{boot:"Toca para despegar · sonido activado",snd_on:"Activar sonido",snd_off:"Desactivar sonido",xv_k:"De dónde viene el 53",xv_d:"El 21 de febrero de 1990, el cohete Sonda 2 XV-53 fue el primero en despegar del Centro de Lanzamiento de Alcântara, en Maranhão, Brasil. Subió unos 101 km para estudiar la ionosfera. SONDA53 nació justo al lado y lleva su número en el nombre: cada marca que atendemos es un nuevo lanzamiento.",f1_l:"Fecha",f2_l:"Base",f2_v:"Alcântara, Brasil",f3_l:"Apogeo",alt_l:"altitud del XV-53",layers:["Troposfera","Estratosfera","Mesosfera","Ionosfera"],apo:"Apogeo del XV-53 · 101 km",eq_t:"La tripulación",eq_d:"Quienes pilotan cada misión.",eq_n:"Fotos del equipo muy pronto.",roles:["Socio fundador · comercial, clientes y contratos","Socia · operaciones, automatización e IA, supervisión de redes","Socio · finanzas, grabaciones y organización interna","Social media","Videomaker","Editor de video · podcasts","Videomaker","Social media · publicaciones"],ct_direct:"¿Prefieres hablar directo?",wa:"WhatsApp comercial",nav_sobre:"Nosotros",nav_ass:"Agencia",nav_edu:"Educación",nav_port:"Portafolio",nav_cont:"Contacto",menu:"Menú",cta_nav:"Hablemos",h1:"Lanzamos marcas más allá de la órbita.",sub:"Marketing, educación y e-sports en una sola misión. SONDA53 crea, entrena y transmite para marcas que quieren ir más lejos.",b1:"Iniciar misión",b2:"Ver portafolio",fr_t:"Tres frentes, un mismo cohete.",c1_t:"Agencia",c1_d:"Sitios web, redes sociales, tráfico pago, diseño, rebranding y audiovisual.",c2_t:"Educación",c2_d:"Entrenamos equipos y estructuramos el marketing dentro de tu empresa.",c3_d:"Torneos digitales y cobertura de luchas: jiu-jitsu, muay thai, taekwondo.",go:"Explorar →",st_t:"Telemetría de la misión",s1:"Proyectos entregados",s2:"Videos producidos",s3:"Eventos cubiertos",s4:"Idiomas del sitio",st_n:"Las tres primeras cifras son ejemplos, por confirmar con los socios.",mani:"Una sonda es la nave que va adonde nadie ha ido. Explora, mide, transmite y vuelve con respuestas. Así trabajamos: con curiosidad, método y valor para ir más lejos.",gold:["nadie","respuestas.","valor"],pf_t:"Misiones recientes",pf_n:"Proyectos de ejemplo. El portafolio real vendrá de la carpeta de Drive.",proj:[["Agencia","Rebranding completo"],["Agencia","Reels mensuales"],["Educación","Entrenamiento de equipo"],["E-sports","Torneo de Free Fire"],["E-sports","Cobertura de muay thai"],["Agencia","Sitio institucional"]],marq:["Sitios web","Tráfico pago","Rebranding","Audiovisual","Entrenamientos","E-sports","Luchas","Diseño"],ct_t:"¿Listo para despegar?",ct_d:"Tres preguntas rápidas. Respondemos en tu idioma, desde cualquier lugar del mundo.",q1:"¿Cómo te llamamos?",q2:"¿Qué necesitas?",q3:"Tu mejor email o WhatsApp",chips:["Sitio web","Redes sociales","Tráfico","Diseño","Rebranding","Entrenamiento","Evento"],next:"Continuar",back:"Volver",send:"Lanzar",done:"Misión recibida, {n}.",done_n:"Prototipo: no se envió ningún dato.",foot:"© 2026 SONDA53 · Agencia, Educación y E-sports · Prototipo de diseño",play:"Ver"}};
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const arts=["radial-gradient(circle at 30% 20%,#E6C99A,transparent 45%),linear-gradient(150deg,#441A1B,#001F34)","conic-gradient(from 90deg at 60% 40%,#001F34,#0d4a73,#B9925B,#001F34)","radial-gradient(circle at 70% 70%,#B9925B,transparent 50%),linear-gradient(200deg,#6b2a2c,#2a0d0e)","repeating-linear-gradient(135deg,#001F34 0 18px,#032a45 18px 36px),radial-gradient(circle at 50% 30%,#B9925B,transparent 60%)","radial-gradient(circle at 20% 80%,#441A1B,transparent 55%),linear-gradient(20deg,#000b14,#B9925B)","linear-gradient(160deg,#0a3a5c,#001F34 60%),radial-gradient(circle at 80% 10%,#fff,transparent 30%)"];
+const CREW=[["Rafão de Menezes","Rafael","rafaodemenezes","RM"],["Greicy Kelly Serafim","Greicy","greicyserafins","GK"],["João Pedro","JP · ou PJ","jp_saants","JP"],["Nathalie","","","N"],["Lukas","","","L"],["Flop","Cláudio","","F"],["Bergs","","","B"],["Kimberly","","","K"]];
+const CART=["radial-gradient(circle at 30% 20%,#E6C99A,transparent 55%),linear-gradient(150deg,#441A1B,#001F34)","radial-gradient(circle at 70% 25%,#B9925B,transparent 55%),linear-gradient(160deg,#0d4a73,#001F34)","conic-gradient(from 210deg at 60% 40%,#B9925B,#441A1B,#001F34,#B9925B)","linear-gradient(160deg,#6b2a2c,#441A1B)","linear-gradient(160deg,#0a3a5c,#001F34)","radial-gradient(circle at 50% 0%,#B9925B,transparent 60%),#2a0d0e","linear-gradient(200deg,#032a45,#000b14)","radial-gradient(circle at 80% 80%,#E6C99A,transparent 50%),#441A1B"];
 let L="pt";
 try{const s=localStorage.getItem("s53lang");if(T[s])L=s}catch(e){}
 const picked=new Set();
@@ -211,11 +290,35 @@ function render(){
   $("#row").innerHTML=t.proj.map((p,i)=>`<article class="proj" data-play style="--art:${arts[i]}"><div class="art"></div><div class="sym"></div><div class="cap glass"><small></small><h3></h3></div></article>`).join("");
   $$("#row .proj").forEach((el,i)=>{el.querySelector("small").textContent=t.proj[i][0];el.querySelector("h3").textContent=t.proj[i][1]});
   $("#chips").innerHTML="";t.chips.forEach((c,i)=>{const b=document.createElement("button");b.type="button";b.textContent=c;b.setAttribute("aria-pressed",picked.has(i));b.onclick=()=>{picked.has(i)?picked.delete(i):picked.add(i);b.setAttribute("aria-pressed",picked.has(i))};$("#chips").append(b)});
+  const mk=(i)=>{const c=CREW[i],a=document.createElement("article");a.className="mate glass";a.innerHTML=`<div class="ph"></div><h3></h3><small></small><p></p>`;const ph=a.querySelector(".ph");ph.style.setProperty("--art",CART[i]);ph.textContent=c[3];a.querySelector("h3").textContent=c[0];a.querySelector("small").textContent=c[1];a.querySelector("p").textContent=t.roles[i];if(c[2]){const l=document.createElement("a");l.href="https://www.instagram.com/"+c[2]+"/";l.target="_blank";l.rel="noopener";l.textContent="@"+c[2];a.append(l)}return a};
+  $("#crew").replaceChildren(...[0,1,2].map(mk));$("#crew2").replaceChildren(...[3,4,5,6,7].map(mk));
+  const LY=$("#layers");LY.textContent="";[[0,0],[12,1],[50,2],[85,3]].forEach(([km,i])=>{const d=document.createElement("div");d.className="layer";d.style.bottom=(km/120*100)+"%";d.textContent=t.layers[i];if(km===0)d.style.borderBottom="0";LY.append(d)});
+  const ap=document.createElement("div");ap.className="layer apo";ap.style.bottom=(101/120*100)+"%";ap.textContent=t.apo;LY.append(ap);
+  $("#snd").setAttribute("aria-label",t[SND.on?"snd_off":"snd_on"]);
   bindHover();
 }
 $$(".lang button").forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem("s53lang",L)}catch(e){}render();$("#hero").classList.add("on")});
 $("#menu").onclick=()=>$("#links").classList.toggle("open");
 $$("#links a").forEach(a=>a.addEventListener("click",()=>$("#links").classList.remove("open")));
+/* sound: on by default; browsers only allow audio after the first tap or key */
+const SND={on:true,ctx:null,master:null,f:null,o:null};
+try{if(localStorage.getItem("s53snd")==="0")SND.on=false}catch(e){}
+function noise(c,d){const b=c.createBuffer(1,Math.round(c.sampleRate*d),c.sampleRate),x=b.getChannelData(0);for(let i=0;i<x.length;i++)x[i]=Math.random()*2-1;const s=c.createBufferSource();s.buffer=b;return s}
+function whoosh(d=1.4,v=.16){const c=SND.ctx;if(!c)return;const s=noise(c,d),bp=c.createBiquadFilter(),g=c.createGain(),t=c.currentTime;bp.type="bandpass";bp.Q.value=1.1;bp.frequency.setValueAtTime(180,t);bp.frequency.exponentialRampToValueAtTime(2600,t+d*.85);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+d*.3);g.gain.exponentialRampToValueAtTime(.0008,t+d);s.connect(bp);bp.connect(g);g.connect(SND.master);s.start(t);s.stop(t+d)}
+function blip(f=760,v=.035){const c=SND.ctx;if(!c||!SND.on)return;const o=c.createOscillator(),g=c.createGain(),t=c.currentTime;o.type="sine";o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*1.5,t+.07);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+.16);o.connect(g);g.connect(SND.master);o.start(t);o.stop(t+.18)}
+function audioInit(){if(SND.ctx)return;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;let c;try{c=new AC()}catch(e){return}SND.ctx=c;
+  const m=c.createGain();m.gain.value=SND.on?1:0;m.connect(c.destination);SND.master=m;
+  const f=c.createBiquadFilter();f.type="lowpass";f.frequency.value=300;f.Q.value=5;const g=c.createGain();g.gain.value=0;f.connect(g);g.connect(m);
+  SND.o=[[55,"sawtooth",.22],[82.6,"sawtooth",.18],[110.4,"sine",.5]].map(([hz,ty,v])=>{const o=c.createOscillator(),og=c.createGain();o.type=ty;o.frequency.value=hz;og.gain.value=v;o.connect(og);og.connect(f);o.start();return o});
+  const lfo=c.createOscillator(),lg=c.createGain();lfo.frequency.value=.07;lg.gain.value=110;lfo.connect(lg);lg.connect(f.frequency);lfo.start();
+  g.gain.linearRampToValueAtTime(.045,c.currentTime+3);SND.f=f;whoosh(1.6,.2)}
+const unlock=()=>{audioInit();if(SND.ctx&&SND.on&&SND.ctx.state==="suspended")SND.ctx.resume()};
+["pointerdown","keydown","touchend"].forEach(ev=>addEventListener(ev,unlock,{passive:true}));
+function setSnd(on){SND.on=on;try{localStorage.setItem("s53snd",on?"1":"0")}catch(e){}const b=$("#snd");b.setAttribute("aria-pressed",on);b.setAttribute("aria-label",T[L][on?"snd_off":"snd_on"]);if(SND.ctx){if(on&&SND.ctx.state==="suspended")SND.ctx.resume();SND.master.gain.setTargetAtTime(on?1:0,SND.ctx.currentTime,.12)}}
+$("#snd").addEventListener("click",()=>setSnd(!SND.on));
+let lastHov=null;const HOV=".btn,.card,.lang button,.chips button,.arrows button,.mate,.proj,.snd";
+addEventListener("pointerover",e=>{const el=e.target.closest(HOV);if(el&&el!==lastHov){blip(el.matches(".card,.proj,.mate")?520:820)}lastHov=el},{passive:true});
+$("#snd").setAttribute("aria-pressed",SND.on);
 render();
 
 /* boot countdown */
@@ -232,7 +335,8 @@ let mx=innerWidth*.7,my=innerHeight*.3,tx=mx,ty=my,sy=0,vel=0,lastY=scrollY,tt=0
 addEventListener("pointermove",e=>{tx=e.clientX;ty=e.clientY},{passive:true});
 const stops=[[0,[68,26,27]],[.3,[0,31,52]],[.65,[0,10,19]],[1,[0,31,52]]];
 function sky(p){let a=stops[0],b=stops[stops.length-1];for(let i=0;i<stops.length-1;i++)if(p>=stops[i][0]&&p<=stops[i+1][0]){a=stops[i];b=stops[i+1];break}const k=(p-a[0])/((b[0]-a[0])||1);const c=a[1].map((v,i)=>Math.round(v+(b[1][i]-v)*k));return`rgb(${c})`}
-const cur=$("#cur"),led=$("#led"),rk=$("#rocket"),tr=$("#trail"),track=$("#track");let mq=0;
+const cur=$("#cur"),led=$("#led"),rk=$("#rocket"),tr=$("#trail"),track=$("#track");let mq=0,fc=0,lastAlt=-1;
+const gauge=$("#gauge"),gfill=$("#gfill"),gline=$("#gline"),probe=$("#probe"),altEl=$("#alt");
 function frame(){
   tt+=.016;mx+=(tx-mx)*.12;my+=(ty-my)*.12;sy=scrollY;vel+=((sy-lastY)-vel)*.1;lastY=sy;
   const max=Math.max(1,document.documentElement.scrollHeight-innerHeight),p=Math.min(1,sy/max);
@@ -245,6 +349,8 @@ function frame(){
   rk.style.transform=`translate(${hx+lift*.6}px,${hy-lift+bob}px) rotate(${hx*.15}deg)`;
   tr.style.transform=`translate(calc(-100% + ${hx+lift*.6-60}px),${hy-lift+bob+40}px) rotate(-35deg) scaleX(${1+Math.min(lift/300,1.5)+Math.abs(vel)*.02})`;
   mq-=1+Math.abs(vel)*.4;const half=track.scrollWidth/2;if(-mq>half)mq+=half;track.style.transform=`translateX(${mq}px)`;
+  const gr=gauge.getBoundingClientRect();if(gr.bottom>0&&gr.top<innerHeight){const k=Math.max(0,Math.min(1,(innerHeight*.85-gr.top)/(gr.height*.9))),e=1-(1-k)**2,alt=101*e,pc=alt/120*100+"%";gfill.style.height=pc;gline.style.height=pc;probe.style.bottom=pc;const a=Math.round(alt);if(a!==lastAlt){altEl.textContent=a;lastAlt=a}}
+  if(SND.f&&SND.on&&(fc++%6===0)){SND.f.frequency.setTargetAtTime(260+p*700+Math.min(Math.abs(vel)*25,1100),SND.ctx.currentTime,.25)}
   const mid=innerHeight*.62;$$(".mw").forEach(w=>{const r=w.getBoundingClientRect();w.classList.toggle("lit",r.top<mid)});
   if(!RM)requestAnimationFrame(frame);
 }
@@ -273,6 +379,6 @@ function show(i){st=i;steps.forEach(s=>s.classList.toggle("on",+s.dataset.s===i)
 $$(".nx").forEach(b=>b.onclick=()=>{if(st===0&&!$("#f_name").value.trim()){$("#f_name").focus();return}show(st+1)});
 $$(".bk").forEach(b=>b.onclick=()=>show(st-1));
 $("#f_name").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();$(".nx").click()}});
-$("#form").addEventListener("submit",e=>{e.preventDefault();if(!$("#f_contact").value.trim()){$("#f_contact").focus();return}$("#doneT").textContent=T[L].done.replace("{n}",$("#f_name").value.trim().split(" ")[0]);show(3);const d=steps[3];d.classList.remove("go");void d.offsetWidth;d.classList.add("go")});
+$("#form").addEventListener("submit",e=>{e.preventDefault();if(!$("#f_contact").value.trim()){$("#f_contact").focus();return}$("#doneT").textContent=T[L].done.replace("{n}",$("#f_name").value.trim().split(" ")[0]);show(3);whoosh(2,.28);const d=steps[3];d.classList.remove("go");void d.offsetWidth;d.classList.add("go")});
 }
 </script>
