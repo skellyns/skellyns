@@ -62,7 +62,7 @@
 <section class="page" data-page="inicio">
   <div class="band"><div class="wrap hero">
     <div>
-      <p class="kick">SONDA53 Assessoria</p>
+      <p class="kick" data-i="kick">Assessoria de marketing digital</p>
       <h1 data-split="h1"></h1>
       <p class="lead" data-i="h1_d"></p>
       <div class="ctas"><a href="#servicos" class="btn mag" data-i="b1">Ver serviços</a><a href="#portfolio" class="btn ghost mag" data-i="b2">Ver portfólio</a></div>
@@ -73,8 +73,7 @@
   <div class="band"><div class="wrap">
     <div class="phead"><h2 data-i="hl_t">Missões em destaque</h2><a href="#portfolio" class="btn ghost sm mag" data-i="b2">Ver portfólio</a></div>
     <p class="lead" data-i="hl_d"></p>
-    <div id="hl"></div>
-    <p class="note" data-i="sample"></p>
+    <div id="hl" data-ph="portfolio-destaques"></div>
   </div></div>
   <div class="band"><div class="wrap">
     <h2 data-i="pr_t">Como uma missão acontece</h2>
@@ -86,8 +85,8 @@
 <!-- SERVIÇOS -->
 <section class="page" data-page="servicos">
   <div class="band"><div class="wrap">
-    <p class="kick" data-i="n2">Serviços</p>
-    <h2 data-i="sv_t">Tudo o que a sua marca precisa para entrar em órbita.</h2>
+    <p class="kick" data-i="sv_k">Serviços de marketing digital</p>
+    <h1 class="ttl" data-i="sv_t">Tudo o que a sua marca precisa para entrar em órbita.</h1>
     <div class="grid3" id="svcs"></div>
   </div></div>
   <div class="band"><div class="wrap">
@@ -97,8 +96,7 @@
   <div class="band"><div class="wrap">
     <p class="kick" data-i="pl_k">Planos</p>
     <h2 data-i="pl_t">Escolha o seu combustível.</h2>
-    <div class="grid3" id="plans"></div>
-    <p class="note" data-i="pl_n"></p>
+    <div class="grid3" id="plans" data-ph="itens-dos-planos"></div>
   </div></div>
 </section>
 
@@ -106,10 +104,9 @@
 <section class="page" data-page="portfolio">
   <div class="band"><div class="wrap">
     <p class="kick" data-i="n3">Portfólio</p>
-    <h2 data-i="pf_t">Marcas que já lançamos.</h2>
+    <h1 class="ttl" data-i="pf_t">Marcas que já lançamos.</h1>
     <div class="filters chips" id="a_filt" data-single data-chips="filters"></div>
-    <div id="pring"></div>
-    <p class="note" data-i="sample"></p>
+    <div id="pring" data-ph="portfolio"></div>
   </div></div>
 </section>
 
@@ -117,16 +114,30 @@
 <section class="page" data-page="sobre">
   <div class="band"><div class="wrap">
     <p class="kick" data-i="n4">Sobre</p>
-    <h2 data-i="ab_t"></h2>
+    <h1 class="ttl" data-i="ab_t"></h1>
     <p class="lead" data-i="ab_d"></p>
     <div class="grid3" id="vals"></div>
   </div></div>
   <div class="band"><div class="wrap">
     <h2 data-i="eq_t">Quem pilota a Assessoria</h2>
-    <div class="crew" data-crew="rafao,jp,greicy"></div>
+    <div class="crew" data-crew="rafao,jp,greicy" data-ph="fotos-da-equipe"></div>
     <div class="crew c5" data-crew="nathalie,kimberly,lukas,bergs,flop"></div>
-    <p class="note" data-i="soon"></p>
   </div></div>
+</section>
+
+<!-- SERVIÇO (uma página por serviço) -->
+<section class="page" data-page="servico">
+  <div class="band"><div class="wrap srv">
+    <p class="kick sv-k"></p>
+    <h1 class="ttl sv-h"></h1>
+    <p class="lead sv-l"></p>
+    <div class="srv-g">
+      <div class="sv-box glass"><h2 data-i="sv_inc">O que inclui</h2><ul class="sv-i"></ul></div>
+      <div class="sv-box glass"><h2 data-i="sv_for">Para quem é</h2><p class="sv-f"></p></div>
+    </div>
+    <div class="ctas"><a href="#contato" class="btn mag sv-cta" data-i="cta"></a><a href="#servicos" class="btn ghost mag" data-i="sv_all"></a></div>
+  </div></div>
+  <div class="band"><div class="wrap"><h2 data-i="sv_rel">Veja também</h2><div class="sv-r"></div></div></div>
 </section>
 
 <!-- CONTATO -->
@@ -134,7 +145,7 @@
   <div class="band"><div class="wrap contact">
     <div>
       <p class="kick" data-i="n5">Contato</p>
-      <h2 data-i="ct_t">Vamos lançar a sua marca?</h2>
+      <h1 class="ttl" data-i="ct_t">Vamos lançar a sua marca?</h1>
       <p class="lead" data-i="ct_d"></p>
       <p class="direct-t" data-i="direct">Prefere falar direto?</p>
       <div class="direct"><a class="btn sm mag" href="https://wa.me/5598981603956" data-i="wa">WhatsApp comercial</a><a class="btn sm ghost" href="https://www.instagram.com/sondaassessoria/" target="_blank" rel="noopener">@sondaassessoria</a></div>
@@ -145,7 +156,7 @@
       <div class="step" data-s="0"><label for="a_name" data-i="q1">Como podemos te chamar?</label><input id="a_name" autocomplete="name" required><div class="fnav"><span></span><button type="button" class="btn nx" data-i="next">Continuar</button></div></div>
       <div class="step" data-s="1"><p class="q" style="margin:0" data-i="q2">Do que você precisa?</p><div class="chips" id="a_chips" data-chips="chips"></div><div class="fnav"><button type="button" class="btn ghost bk" data-i="back">Voltar</button><button type="button" class="btn nx" data-i="next">Continuar</button></div></div>
       <div class="step" data-s="2"><label for="a_contact" data-i="q3">Seu melhor e-mail ou WhatsApp</label><input id="a_contact" autocomplete="email"><div class="fnav"><button type="button" class="btn ghost bk" data-i="back">Voltar</button><button type="submit" class="btn" data-i="send">Lançar</button></div></div>
-      <div class="step done" data-s="3"><div class="rk"></div><p class="q doneT" style="margin:0"></p><p class="note" data-i="done_n"></p></div>
+      <div class="step done" data-s="3"><div class="rk"></div><p class="q doneT" style="margin:0"></p><p class="note" data-i="done_n"></p><a class="btn mag waGo" target="_blank" rel="noopener" data-i="wa_send">WhatsApp</a></div>
     </form>
   </div></div>
 </section>
@@ -161,26 +172,26 @@ const ART=["radial-gradient(circle at 30% 20%,#E6C99A,transparent 45%),linear-gr
 const PJ=[[1,0],[2,1],[3,2],[4,3],[5,4],[6,5],[6,6],[1,7],[5,8]];
 const KIND=["f","v","v","f","f","v","v","f","f"];
 const dict={
-pt:{sub:"Assessoria",n1:"Início",n2:"Serviços",n3:"Portfólio",n4:"Sobre",n5:"Contato",cta:"Pedir proposta",h1:"Sua marca no centro da órbita.",h1_d:"Sites, redes sociais, tráfego pago, design, rebranding e audiovisual girando em torno de um só objetivo: fazer a sua marca crescer.",b1:"Ver serviços",b2:"Ver portfólio",planet:"Sua marca",marq:["Sites","Redes sociais","Tráfego pago","Design","Rebranding","Audiovisual"],hl_t:"Missões em destaque",hl_d:"Os projetos giram em órbita sem parar. Passe o mouse para frear, arraste ou use as setas, e clique para abrir.",pr_t:"Como uma missão acontece",cb_t:"Sua marca pronta para decolar?",
+pt:{srv:[["criacao-de-sites","Criação de sites","Criação de sites profissionais que vendem.","Sites institucionais, lojas virtuais e páginas de campanha rápidos, bonitos e preparados para aparecer no Google, em português, inglês e espanhol.",["Site institucional e landing pages","Loja virtual","Otimização para o Google (SEO) e velocidade","Versões em vários idiomas","Integração com WhatsApp, Instagram e anúncios"],"Empresas que precisam de um endereço próprio na internet para apresentar a marca, receber contatos e vender sem depender só das redes sociais.",0],["gestao-de-redes-sociais","Gestão de redes sociais","Gestão de redes sociais com estratégia e constância.","Planejamos, criamos e publicamos o conteúdo do Instagram e do TikTok da sua marca, com calendário mensal e relatório de resultados.",["Planejamento e calendário editorial","Criação de posts, carrosséis e reels","Publicação e gestão diária","Relatório mensal de desempenho","Reunião de alinhamento"],"Marcas que querem estar presentes nas redes todos os dias, com conteúdo profissional, sem ocupar o tempo da equipe.",1],["trafego-pago","Tráfego pago","Tráfego pago no Meta e no Google com meta clara.","Anúncios no Instagram, no Facebook e no Google planejados para gerar contatos e vendas, com otimização contínua e relatório de verdade.",["Campanhas no Meta Ads (Instagram e Facebook)","Campanhas no Google Ads","Públicos, criativos e testes","Otimização semanal","Relatório com custo por contato e por venda"],"Empresas que querem acelerar vendas e contatos com investimento acompanhado de perto e resultado medido.",2],["design-grafico","Design gráfico","Design gráfico que segura o olhar.","Posts, apresentações, materiais impressos e peças de campanha com a identidade da sua marca aplicada em cada detalhe.",["Peças para redes sociais","Apresentações comerciais","Materiais impressos","Peças para campanhas e eventos"],"Marcas que precisam de peças bonitas e consistentes para vender, apresentar e comunicar.",3],["rebranding","Rebranding","Rebranding: uma nova identidade para a sua marca.","Do diagnóstico ao manual da marca aplicado: logotipo, paleta, tipografia e tom de voz pensados para o momento atual do seu negócio.",["Diagnóstico da marca e do mercado","Logotipo, paleta e tipografia","Tom de voz e posicionamento","Manual da marca","Aplicação nas redes e nos materiais"],"Empresas que cresceram, mudaram de público ou sentem que a marca atual não representa mais quem elas são.",4],["producao-audiovisual","Produção audiovisual","Produção audiovisual com equipe própria.","Reels, videocasts, fotografia e cobertura de eventos com captação, edição e entrega feitas pela nossa própria equipe de vídeo.",["Reels e vídeos para redes","Gravação e edição de podcast e videocast","Fotografia de produto e institucional","Cobertura de eventos","Roteiros"],"Marcas que querem vídeo e foto de qualidade, com constância, para redes, anúncios e site.",5]],srv_k:"SONDA53 Assessoria",sv_all:"Todos os serviços",kick:"Assessoria de marketing digital",sv_k:"Serviços de marketing digital",sub:"Assessoria",n1:"Início",n2:"Serviços",n3:"Portfólio",n4:"Sobre",n5:"Contato",cta:"Pedir proposta",h1:"Sua marca no centro da órbita.",h1_d:"Sites, redes sociais, tráfego pago, design, rebranding e audiovisual girando em torno de um só objetivo: fazer a sua marca crescer.",b1:"Ver serviços",b2:"Ver portfólio",planet:"Sua marca",marq:["Sites","Redes sociais","Tráfego pago","Design","Rebranding","Audiovisual"],hl_t:"Missões em destaque",hl_d:"Os projetos giram em órbita sem parar. Passe o mouse para frear, arraste ou use as setas, e clique para abrir.",pr_t:"Como uma missão acontece",cb_t:"Sua marca pronta para decolar?",
 svc:[["Sites","Sites rápidos e bonitos, prontos para vender, em vários idiomas.",["Institucional","Loja virtual","Campanha"]],["Redes sociais","Planejamento, conteúdo e gestão diária do Instagram e do TikTok.",["Calendário","Postagens","Relatório"]],["Tráfego pago","Anúncios no Meta e no Google com meta clara e relatório de verdade.",["Meta Ads","Google Ads","Otimização"]],["Design","Peças que seguram o olhar: posts, apresentações e impressos.",["Social","Apresentações","Impressos"]],["Rebranding","Nova identidade, do diagnóstico ao manual da marca aplicado.",["Diagnóstico","Logo e paleta","Manual"]],["Audiovisual","Reels, podcast, fotos e cobertura com equipe própria de vídeo.",["Reels","Podcast","Fotografia"]]],
 proc:[["Diagnóstico","Entendemos a marca e o mercado."],["Estratégia","Definimos metas, canais e tom."],["Produção","Criamos conteúdo, peças e sites."],["Lançamento","Publicamos e ligamos o tráfego."],["Análise","Medimos e ajustamos todo mês."]],
-sv_t:"Tudo o que a sua marca precisa para entrar em órbita.",pl_k:"Planos",pl_t:"Escolha o seu combustível.",pl_n:"Itens de exemplo. O conteúdo de cada plano virá dos planos oficiais da SONDA53.",
+sv_t:"Tudo o que a sua marca precisa para entrar em órbita.",pl_k:"Planos",pl_t:"Escolha o seu combustível.",
 plans:[["Audiovisual",["Captação mensal","Edição de reels","Fotos de produto","Roteiros"]],["Gestão Start",["Gestão de 1 rede","Calendário mensal","Design de peças","Relatório mensal"]],["Gestão Plus",["Gestão de 2 redes","Posts e reels","Tráfego pago","Reunião mensal"]]],
 pf_t:"Marcas que já lançamos.",filters:["Todos","Sites","Redes","Tráfego","Design","Rebranding","Audiovisual"],ptitles:["Site institucional","Gestão de Instagram","Campanha de lançamento","Kit de posts","Nova identidade visual","Reels mensais","Videocast","Loja virtual","Manual da marca"],
 ab_t:"Uma agência que trabalha como missão espacial.",ab_d:"Nada sai sem plano de voo. Cada cliente tem estratégia, calendário e números acompanhados de perto pela mesma equipe que cria.",vals:[["Curiosidade","Estudamos o seu mercado antes de criar a primeira peça."],["Método","Planejamento, calendário e relatório: sem achismo."],["Coragem","Ideias que fazem a marca ser lembrada, não só vista."]],eq_t:"Quem pilota a Assessoria",
 ct_t:"Vamos lançar a sua marca?",ct_d:"Três perguntas rápidas. Os planos são sob consulta: respondemos com uma proposta sob medida.",q2:"Do que você precisa?",chips:["Site","Redes sociais","Tráfego pago","Design","Rebranding","Audiovisual","Plano Audiovisual","Gestão Start","Gestão Plus"]},
-en:{sub:"Agency",n1:"Home",n2:"Services",n3:"Portfolio",n4:"About",n5:"Contact",cta:"Request a proposal",h1:"Your brand at the centre of the orbit.",h1_d:"Websites, social media, paid traffic, design, rebranding and video orbiting a single goal: growing your brand.",b1:"See services",b2:"See portfolio",planet:"Your brand",marq:["Websites","Social media","Paid traffic","Design","Rebranding","Video"],hl_t:"Featured missions",hl_d:"Our projects orbit without stopping. Hover to slow them, drag or use the arrows, and click to open.",pr_t:"How a mission happens",cb_t:"Is your brand ready for liftoff?",
+en:{srv:[["criacao-de-sites","Website design","Professional websites built to sell.","Corporate websites, online stores and campaign pages that are fast, beautiful and ready to show up on Google, in Portuguese, English and Spanish.",["Corporate website and landing pages","Online store","Google optimisation (SEO) and speed","Multilingual versions","WhatsApp, Instagram and ads integration"],"Companies that need their own address on the internet to present the brand, receive enquiries and sell without relying only on social media.",0],["gestao-de-redes-sociais","Social media management","Social media management with strategy and consistency.","We plan, create and publish your brand's Instagram and TikTok content, with a monthly calendar and a results report.",["Planning and editorial calendar","Posts, carousels and reels","Daily posting and management","Monthly performance report","Alignment meeting"],"Brands that want to be present on social media every day, with professional content, without taking up the team's time.",1],["trafego-pago","Paid traffic","Paid ads on Meta and Google with clear goals.","Instagram, Facebook and Google ads planned to bring enquiries and sales, with ongoing optimisation and honest reporting.",["Meta Ads campaigns (Instagram and Facebook)","Google Ads campaigns","Audiences, creatives and tests","Weekly optimisation","Report with cost per lead and per sale"],"Companies that want to speed up sales and enquiries with closely watched spend and measured results.",2],["design-grafico","Graphic design","Graphic design that holds the eye.","Posts, decks, print material and campaign pieces with your brand identity applied in every detail.",["Social media pieces","Sales decks","Print material","Campaign and event pieces"],"Brands that need beautiful, consistent pieces to sell, present and communicate.",3],["rebranding","Rebranding","Rebranding: a new identity for your brand.","From diagnosis to an applied brand manual: logo, palette, type and tone of voice designed for where your business is today.",["Brand and market diagnosis","Logo, palette and typography","Tone of voice and positioning","Brand manual","Rollout on social media and material"],"Companies that have grown, changed audience or feel their current brand no longer shows who they are.",4],["producao-audiovisual","Video production","Video production with our own crew.","Reels, videocasts, photography and event coverage, shot, edited and delivered by our own video team.",["Reels and social videos","Podcast and videocast recording and editing","Product and corporate photography","Event coverage","Scripts"],"Brands that want quality video and photos, consistently, for social media, ads and their website.",5]],srv_k:"SONDA53 Agency",sv_all:"All services",kick:"Digital marketing agency",sv_k:"Digital marketing services",sub:"Agency",n1:"Home",n2:"Services",n3:"Portfolio",n4:"About",n5:"Contact",cta:"Request a proposal",h1:"Your brand at the centre of the orbit.",h1_d:"Websites, social media, paid traffic, design, rebranding and video orbiting a single goal: growing your brand.",b1:"See services",b2:"See portfolio",planet:"Your brand",marq:["Websites","Social media","Paid traffic","Design","Rebranding","Video"],hl_t:"Featured missions",hl_d:"Our projects orbit without stopping. Hover to slow them, drag or use the arrows, and click to open.",pr_t:"How a mission happens",cb_t:"Is your brand ready for liftoff?",
 svc:[["Websites","Fast, beautiful websites built to sell, in several languages.",["Corporate","Online store","Campaign"]],["Social media","Planning, content and daily management of Instagram and TikTok.",["Calendar","Posting","Reports"]],["Paid traffic","Meta and Google ads with clear goals and honest reporting.",["Meta Ads","Google Ads","Optimisation"]],["Design","Pieces that hold the eye: posts, decks and print.",["Social","Decks","Print"]],["Rebranding","A new identity, from diagnosis to an applied brand manual.",["Diagnosis","Logo and palette","Manual"]],["Video","Reels, podcasts, photos and coverage by our own video team.",["Reels","Podcast","Photography"]]],
 proc:[["Diagnosis","We study the brand and market."],["Strategy","We set goals, channels and tone."],["Production","We create content, pieces, sites."],["Launch","We publish and switch on ads."],["Analysis","We measure and adjust monthly."]],
-sv_t:"Everything your brand needs to reach orbit.",pl_k:"Plans",pl_t:"Choose your fuel.",pl_n:"Sample items. Each plan's content will come from SONDA53's official plans.",
+sv_t:"Everything your brand needs to reach orbit.",pl_k:"Plans",pl_t:"Choose your fuel.",
 plans:[["Video",["Monthly shoot","Reels editing","Product photos","Scripts"]],["Management Start",["1 network managed","Monthly calendar","Design pieces","Monthly report"]],["Management Plus",["2 networks managed","Posts and reels","Paid traffic","Monthly meeting"]]],
 pf_t:"Brands we have launched.",filters:["All","Websites","Social","Traffic","Design","Rebranding","Video"],ptitles:["Corporate website","Instagram management","Launch campaign","Post kit","New visual identity","Monthly reels","Videocast","Online store","Brand manual"],
 ab_t:"An agency that works like a space mission.",ab_d:"Nothing leaves without a flight plan. Every client gets strategy, a calendar and numbers watched closely by the same team that creates.",vals:[["Curiosity","We study your market before creating the first piece."],["Method","Planning, calendar and reports: no guesswork."],["Nerve","Ideas that make a brand remembered, not just seen."]],eq_t:"Who flies the Agency",
 ct_t:"Shall we launch your brand?",ct_d:"Three quick questions. Plans are priced on request: we reply with a tailored proposal.",q2:"What do you need?",chips:["Website","Social media","Paid traffic","Design","Rebranding","Video","Video plan","Management Start","Management Plus"]},
-es:{sub:"Agencia",n1:"Inicio",n2:"Servicios",n3:"Portafolio",n4:"Nosotros",n5:"Contacto",cta:"Pedir propuesta",h1:"Tu marca en el centro de la órbita.",h1_d:"Webs, redes sociales, tráfico pago, diseño, rebranding y audiovisual girando alrededor de un solo objetivo: hacer crecer tu marca.",b1:"Ver servicios",b2:"Ver portafolio",planet:"Tu marca",marq:["Webs","Redes sociales","Tráfico pago","Diseño","Rebranding","Audiovisual"],hl_t:"Misiones destacadas",hl_d:"Los proyectos giran en órbita sin parar. Pasa el mouse para frenar, arrastra o usa las flechas, y haz clic para abrir.",pr_t:"Cómo sucede una misión",cb_t:"¿Tu marca lista para despegar?",
+es:{srv:[["criacao-de-sites","Creación de sitios web","Sitios web profesionales que venden.","Webs institucionales, tiendas online y páginas de campaña rápidas, bonitas y preparadas para aparecer en Google, en portugués, inglés y español.",["Web institucional y landing pages","Tienda online","Optimización para Google (SEO) y velocidad","Versiones en varios idiomas","Integración con WhatsApp, Instagram y anuncios"],"Empresas que necesitan una dirección propia en internet para presentar la marca, recibir contactos y vender sin depender solo de las redes sociales.",0],["gestao-de-redes-sociais","Gestión de redes sociales","Gestión de redes sociales con estrategia y constancia.","Planificamos, creamos y publicamos el contenido de Instagram y TikTok de tu marca, con calendario mensual e informe de resultados.",["Planificación y calendario editorial","Posts, carruseles y reels","Publicación y gestión diaria","Informe mensual de desempeño","Reunión de alineación"],"Marcas que quieren estar presentes en las redes todos los días, con contenido profesional, sin ocupar el tiempo del equipo.",1],["trafego-pago","Tráfico pago","Tráfico pago en Meta y Google con metas claras.","Anuncios en Instagram, Facebook y Google pensados para generar contactos y ventas, con optimización continua e informes reales.",["Campañas en Meta Ads (Instagram y Facebook)","Campañas en Google Ads","Públicos, creatividades y pruebas","Optimización semanal","Informe con costo por contacto y por venta"],"Empresas que quieren acelerar ventas y contactos con una inversión seguida de cerca y resultados medidos.",2],["design-grafico","Diseño gráfico","Diseño gráfico que atrapa la mirada.","Posts, presentaciones, impresos y piezas de campaña con la identidad de tu marca aplicada en cada detalle.",["Piezas para redes sociales","Presentaciones comerciales","Material impreso","Piezas para campañas y eventos"],"Marcas que necesitan piezas bonitas y coherentes para vender, presentar y comunicar.",3],["rebranding","Rebranding","Rebranding: una nueva identidad para tu marca.","Del diagnóstico al manual de marca aplicado: logotipo, paleta, tipografía y tono de voz pensados para el momento actual de tu negocio.",["Diagnóstico de marca y mercado","Logotipo, paleta y tipografía","Tono de voz y posicionamiento","Manual de marca","Aplicación en redes y materiales"],"Empresas que crecieron, cambiaron de público o sienten que su marca ya no representa quiénes son.",4],["producao-audiovisual","Producción audiovisual","Producción audiovisual con equipo propio.","Reels, videocasts, fotografía y cobertura de eventos con rodaje, edición y entrega a cargo de nuestro propio equipo de video.",["Reels y videos para redes","Grabación y edición de podcast y videocast","Fotografía de producto e institucional","Cobertura de eventos","Guiones"],"Marcas que quieren video y foto de calidad, con constancia, para redes, anuncios y su web.",5]],srv_k:"SONDA53 Agencia",sv_all:"Todos los servicios",kick:"Agencia de marketing digital",sv_k:"Servicios de marketing digital",sub:"Agencia",n1:"Inicio",n2:"Servicios",n3:"Portafolio",n4:"Nosotros",n5:"Contacto",cta:"Pedir propuesta",h1:"Tu marca en el centro de la órbita.",h1_d:"Webs, redes sociales, tráfico pago, diseño, rebranding y audiovisual girando alrededor de un solo objetivo: hacer crecer tu marca.",b1:"Ver servicios",b2:"Ver portafolio",planet:"Tu marca",marq:["Webs","Redes sociales","Tráfico pago","Diseño","Rebranding","Audiovisual"],hl_t:"Misiones destacadas",hl_d:"Los proyectos giran en órbita sin parar. Pasa el mouse para frenar, arrastra o usa las flechas, y haz clic para abrir.",pr_t:"Cómo sucede una misión",cb_t:"¿Tu marca lista para despegar?",
 svc:[["Webs","Webs rápidas y bonitas, listas para vender, en varios idiomas.",["Institucional","Tienda online","Campaña"]],["Redes sociales","Planificación, contenido y gestión diaria de Instagram y TikTok.",["Calendario","Posteos","Informe"]],["Tráfico pago","Anuncios en Meta y Google con metas claras e informes reales.",["Meta Ads","Google Ads","Optimización"]],["Diseño","Piezas que atrapan la mirada: posts, presentaciones e impresos.",["Social","Presentaciones","Impresos"]],["Rebranding","Nueva identidad, del diagnóstico al manual de marca aplicado.",["Diagnóstico","Logo y paleta","Manual"]],["Audiovisual","Reels, podcast, fotos y cobertura con equipo propio de video.",["Reels","Podcast","Fotografía"]]],
 proc:[["Diagnóstico","Entendemos la marca y el mercado."],["Estrategia","Definimos metas, canales y tono."],["Producción","Creamos contenido, piezas y webs."],["Lanzamiento","Publicamos y activamos anuncios."],["Análisis","Medimos y ajustamos cada mes."]],
-sv_t:"Todo lo que tu marca necesita para entrar en órbita.",pl_k:"Planes",pl_t:"Elige tu combustible.",pl_n:"Ítems de ejemplo. El contenido de cada plan vendrá de los planes oficiales de SONDA53.",
+sv_t:"Todo lo que tu marca necesita para entrar en órbita.",pl_k:"Planes",pl_t:"Elige tu combustible.",
 plans:[["Audiovisual",["Rodaje mensual","Edición de reels","Fotos de producto","Guiones"]],["Gestión Start",["Gestión de 1 red","Calendario mensual","Diseño de piezas","Informe mensual"]],["Gestión Plus",["Gestión de 2 redes","Posts y reels","Tráfico pago","Reunión mensual"]]],
 pf_t:"Marcas que ya lanzamos.",filters:["Todos","Webs","Redes","Tráfico","Diseño","Rebranding","Audiovisual"],ptitles:["Web institucional","Gestión de Instagram","Campaña de lanzamiento","Kit de posts","Nueva identidad visual","Reels mensuales","Videocast","Tienda online","Manual de marca"],
 ab_t:"Una agencia que trabaja como misión espacial.",ab_d:"Nada sale sin plan de vuelo. Cada cliente tiene estrategia, calendario y números seguidos de cerca por el mismo equipo que crea.",vals:[["Curiosidad","Estudiamos tu mercado antes de crear la primera pieza."],["Método","Planificación, calendario e informe: sin suposiciones."],["Valor","Ideas que hacen que la marca se recuerde, no solo se vea."]],eq_t:"Quién pilota la Agencia",
@@ -188,22 +199,22 @@ ct_t:"¿Lanzamos tu marca?",ct_d:"Tres preguntas rápidas. Los planes son a cons
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
 let D0,RING;
 const item=(d,i)=>({art:ART[i%ART.length],cat:d.filters[PJ[i][0]],title:d.ptitles[PJ[i][1]],kind:KIND[i]});
-function filt(reset){const box=$("#a_filt"),pr=box.querySelector("[aria-pressed=true]"),k=pr?[...box.children].indexOf(pr):0;RING($("#pring"),PJ.map((p,i)=>i).filter(i=>!k||PJ[i][0]===k).map(i=>item(D0,i)),reset)}
-S53.start({id:"ass",dict,tone:61.7,sky:[[0,[0,31,52]],[.5,[0,12,22]],[1,[0,31,52]]],
+function filt(reset){const box=$("#a_filt")||el("div"),pr=box.querySelector("[aria-pressed=true]"),k=pr?[...box.children].indexOf(pr):0;RING($("#pring"),PJ.map((p,i)=>i).filter(i=>!k||PJ[i][0]===k).map(i=>item(D0,i)),reset)}
+S53.start({id:"ass",dict,pickBox:"a_chips",srvList:"servicos",tone:61.7,sky:[[0,[0,31,52]],[.5,[0,12,22]],[1,[0,31,52]]],
  build(d,L,{ring}){D0=d;RING=ring;
   /* orbit picture: 3 rings, 2 services each */
-  const sys=$("#sys");sys.replaceChildren();[[46,26],[70,38],[94,52]].forEach(([sz,dur],r)=>{const ring=el("div","ring");ring.style.width=ring.style.height=sz+"%";ring.style.setProperty("--d",dur+"s");if(r===1)ring.style.animationDirection="reverse";[0,1].forEach(j=>{const s=el("a","sat");s.href="#servicos";const sp=el("span","glass",d.marq[r*2+j]);sp.style.setProperty("--d",dur+"s");if(r===1)sp.style.animationDirection="normal";s.append(sp);ring.append(s)});sys.append(ring)});sys.append(el("div","planet",d.planet));
+  const sys=$("#sys")||el("div");sys.replaceChildren();[[46,26],[70,38],[94,52]].forEach(([sz,dur],r)=>{const ring=el("div","ring");ring.style.width=ring.style.height=sz+"%";ring.style.setProperty("--d",dur+"s");if(r===1)ring.style.animationDirection="reverse";[0,1].forEach(j=>{const s=el("a","sat");s.href="#servico/"+d.srv[r*2+j][0];const sp=el("span","glass",d.marq[r*2+j]);sp.style.setProperty("--d",dur+"s");if(r===1)sp.style.animationDirection="normal";s.append(sp);ring.append(s)});sys.append(ring)});sys.append(el("div","planet",d.planet));
   ring($("#hl"),[0,4,5,1,6,7,2,8].map(i=>item(d,i)));
   filt(false);
   $$("[data-proc]").forEach(b=>b.replaceChildren(...d.proc.map(([h,p],i)=>{const x=el("div");x.append(el("b",null,i+1),el("h3","l1",h),el("p","l2",p));return x})));
-  $("#svcs").replaceChildren(...d.svc.map(([h,p,inc],i)=>{const c=el("article","card glass tilt svc");c.style.setProperty("--art",ART[i]);c.append(el("span","num","0"+(i+1)),el("h3","l1",h),el("p","l2",p));const ul=el("ul","inc");inc.forEach(t=>ul.append(el("li",null,t)));c.append(ul);return c}));
-  $("#plans").replaceChildren(...d.plans.map(([h,items],i)=>{const c=el("article","card glass plan"+(i===2?" hot":""));c.append(el("h3","l1",h),el("p","price",d.consult));const ul=el("ul");items.forEach(t=>ul.append(el("li","l1",t)));c.append(ul);const b=el("a","btn mag",d.ask);b.href="#contato";b.dataset.pick="a_chips:"+(6+i);c.append(b);return c}));
-  $("#vals").replaceChildren(...d.vals.map(([h,p],i)=>{const c=el("article","card glass val");c.append(el("span","num","0"+(i+1)),el("h3","l1",h),el("p","l2",p));return c}));
+  $("#svcs")?.replaceChildren(...d.svc.map(([h,p,inc],i)=>{const c=el("article","card glass tilt svc");c.style.setProperty("--art",ART[i]);c.append(el("span","num","0"+(i+1)),el("h3","l1",h),el("p","l2",p));const ul=el("ul","inc");inc.forEach(t=>ul.append(el("li",null,t)));c.append(ul);const m=el("a","more",d.more);m.href="#servico/"+d.srv[i][0];c.append(m);return c}));
+  $("#plans")?.replaceChildren(...d.plans.map(([h,items],i)=>{const c=el("article","card glass plan"+(i===2?" hot":""));c.append(el("h3","l1",h),el("p","price",d.consult));const ul=el("ul");items.forEach(t=>ul.append(el("li","l1",t)));c.append(ul);const b=el("a","btn mag",d.ask);b.href="#contato";b.dataset.pick="a_chips:"+(6+i);c.append(b);return c}));
+  $("#vals")?.replaceChildren(...d.vals.map(([h,p],i)=>{const c=el("article","card glass val");c.append(el("span","num","0"+(i+1)),el("h3","l1",h),el("p","l2",p));return c}));
  },
  onFrame(){const pr=$$(".page.on [data-proc]");pr.forEach(b=>{const r=b.getBoundingClientRect(),k=Math.max(0,Math.min(1,(innerHeight*.8-r.top)/(r.height+innerHeight*.3)));b.style.setProperty("--fill",k*100+"%")})}
 });
-$("#a_filt").addEventListener("pick",()=>filt(true));
-if(!$("#a_filt [aria-pressed=true]"))$("#a_filt button").click();
+$("#a_filt")?.addEventListener("pick",()=>filt(true));
+if(!$("#a_filt [aria-pressed=true]"))$("#a_filt button")?.click();
 }
 </script>
 </body></html>

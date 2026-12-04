@@ -206,3 +206,19 @@ footer .soc{padding-block:5px}
 @media(max-width:600px){.nav{gap:6px;padding-left:12px}.brand{width:88px}.sub{font-size:11px;padding-left:8px}.lang button{padding:8px 5px}.snd,.icon{width:32px}.menu{padding:10px 11px}.pgrid{grid-template-columns:minmax(0,1fr)}.crew{grid-template-columns:minmax(0,1fr)}.crew.c4,.crew.c5{grid-template-columns:repeat(2,minmax(0,1fr))}.eco{grid-template-columns:minmax(0,1fr)}.mform{padding:22px}}
 @media(max-width:420px){.sub{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}[data-split] .w{opacity:1;transform:none}}
+/* page titles (one h1 per page), service pages, "learn more" links */
+h1.ttl{font-size:clamp(32px,5vw,56px);max-width:18ch}
+.more{display:inline-block;margin-top:16px;font-weight:600;font-size:15px;color:var(--accent2);text-decoration:none}
+.more:hover{text-decoration:underline;text-underline-offset:4px}
+.srv-g{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;margin-top:36px}
+.sv-box{border-radius:24px;padding:28px}
+.sv-box h2{font-size:22px;max-width:none}
+.sv-i{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.sv-i li{display:flex;gap:12px;color:var(--soft);font-size:16px}
+.sv-i li::before{content:"";flex:none;width:8px;height:8px;margin-top:8px;border-radius:50%;background:var(--accent)}
+.sv-f{color:var(--soft);font-size:17px;margin:18px 0 0}
+.sv-r{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.srv .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.srvs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.done .waGo{margin-top:16px}
+@media(max-width:800px){.srv-g,.srvs{grid-template-columns:minmax(0,1fr)}}

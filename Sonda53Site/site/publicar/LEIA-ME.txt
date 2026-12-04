@@ -1,0 +1,13 @@
+SONDA53 · site pronto para publicar (gerado em 2026-12-04)
+
+Como publicar
+1. Envie TODO o conteúdo desta pasta para a raiz do domínio (public_html ou equivalente).
+2. Abra https://sonda53.com/ e confira. Cada página tem endereço próprio, em três idiomas:
+   português na raiz, inglês em /en/ e espanhol em /es/.
+3. No Google Search Console, adicione o domínio e envie https://sonda53.com/sitemap.xml.
+
+Domínio
+O domínio configurado é https://sonda53.com. Se for outro, troque BASE em build/seo.js
+e rode de novo: node build/build.js
+
+Não edite os arquivos desta pasta à mão: altere o protótipo (prototipo-home) e gere de novo.
